@@ -1,0 +1,1349 @@
+Source,Target,Weight,Type
+USA,Germany,1.0,direct
+USA,USA,1.0,direct
+USA,Japan,1.0,direct
+USA,Comanche Indians,1.0,direct
+USA,Kiowa Indians,1.0,direct
+USA,Arapaho Indians,1.0,direct
+USA,Cheyenne Indians,1.0,direct
+USA,Vichy France,1.0,direct
+USA,Mexico,1.0,direct
+USA,Vietnam,1.0,direct
+USA,Comanches,1.0,direct
+USA,Apaches,1.0,direct
+USA,Russia,1.0,direct
+USA,Sioux,1.0,direct
+USA,Iraq,1.0,direct
+USA,UK,1.0,direct
+USA,Creek Indians,1.0,direct
+USA,Moros,1.0,direct
+USA,Sauk Indians,1.0,direct
+USA,Philippines,1.0,direct
+USA,Louisiana Pirates,1.0,direct
+USA,Bannock Indians,1.0,direct
+USA,Cuba,1.0,direct
+USA,Nez Perce Indians,1.0,direct
+USA,Shoshone Indians,1.0,direct
+USA,Cheyenne,1.0,direct
+USA,China,1.0,direct
+USA,Chinese Boxer Rebels,1.0,direct
+USA,Boxers,1.0,direct
+USA,Warlord Zhang Xun,1.0,direct
+USA,Brunswick,1.0,direct
+USA,Seminole Indians,1.0,direct
+USA,Apache Indians,1.0,direct
+USA,Taqelma Indians,1.0,direct
+USA,Sioux Indians,1.0,direct
+USA,Creeks,1.0,direct
+USA,Seminoles,1.0,direct
+USA,Italy,1.0,direct
+USA,North Korea,1.0,direct
+USA,Canadian Colonists,1.0,direct
+USA,Shawnee,1.0,direct
+USA,Indian Allies,1.0,direct
+USA,Algiers,1.0,direct
+USA,Vietcong,1.0,direct
+USA,Camp Grant Apache,1.0,direct
+USA,Navajo Indians,1.0,direct
+USA,Yakima,1.0,direct
+USA,Klikitat,1.0,direct
+USA,Chinook,1.0,direct
+USA,Canada,1.0,direct
+USA,Spain,1.0,direct
+USA,Pit River Indians,1.0,direct
+USA,Loyalists,1.0,direct
+USA,Mexican Rebels,1.0,direct
+USA,Tripoli,1.0,direct
+USA,Cayuse Indians,1.0,direct
+USA,Comanche,1.0,direct
+USA,Kickapoo Indians,1.0,direct
+USA,New Mexico Rebels,1.0,direct
+USA,Miami Indians,1.0,direct
+USA,Shawnee Indians,1.0,direct
+USA,Navajo,1.0,direct
+USA,Hesse,1.0,direct
+USA,Coer D'Alanes Indians,1.0,direct
+USA,Spokane Indians,1.0,direct
+USA,Palouses Indians,1.0,direct
+USA,Yakima Indians,1.0,direct
+USA,Grenada,1.0,direct
+USA,France,1.0,direct
+USA,Loyalist Militia,1.0,direct
+USA,Hillabee Indians,1.0,direct
+USA,Indians,1.0,direct
+USA,Karankawa Indians,1.0,direct
+USA,Taliban,1.0,direct
+USA,Korea,1.0,direct
+USA,Al Qaeda,1.0,direct
+USA,Laos,1.0,direct
+USA,Modoc Indians,1.0,direct
+USA,Wyandot Indians,1.0,direct
+USA,Mohawk Indians,1.0,direct
+USA,Iroquois Indians,1.0,direct
+USA,Ogala Sioux,1.0,direct
+USA,Laotian Communists,1.0,direct
+USA,Blackfoot,1.0,direct
+USA,Mohawks,1.0,direct
+USA,Somali Rebels,1.0,direct
+USA,Moro Rebels,1.0,direct
+USA,Vietnamese Civilians,1.0,direct
+USA,Kickapoo,1.0,direct
+USA,Cherokee Indians,1.0,direct
+USA,Panama,1.0,direct
+USA,Sawk Indians,1.0,direct
+USA,Peyoute Indians,1.0,direct
+USA,Shays Rebels,1.0,direct
+USA,Coer D'Alane Indians,1.0,direct
+USA,Palouse Indians,1.0,direct
+USA,Paiute Indians,1.0,direct
+USA,Delaware Indians,1.0,direct
+USA,Arapahoe,1.0,direct
+USA,Romania,1.0,direct
+USA,Ute Indians,1.0,direct
+USA,New Mexican Rebels,1.0,direct
+USA,Fox Indians,1.0,direct
+USA,Wynadot Indians,1.0,direct
+USA,Filippino Rebels,1.0,direct
+USA,Philipino Rebels,1.0,direct
+USA,Dominican Leftists,1.0,direct
+USA,Coeur D'Alane Indians,1.0,direct
+USA,Massachussetts Rebels,1.0,direct
+USA,Congolese Leftists,1.0,direct
+USA,Southern Cheyenne Indians,1.0,direct
+USA,Native Allies,1.0,direct
+USA,Shawnee Confederacy,1.0,direct
+USA,Arapaho,1.0,direct
+USA,Shoshoni Indians,1.0,direct
+USA,Santee Sioux Indians,1.0,direct
+Germany,Russia,1.0,direct
+Germany,Australia,1.0,direct
+Germany,Dagomba Tribesmen,1.0,direct
+Germany,UK,1.0,direct
+Germany,France,1.0,direct
+Germany,Denmark,1.0,direct
+Germany,Austria,1.0,direct
+Germany,Belgium,1.0,direct
+Germany,Romania,1.0,direct
+Germany,German Confederation,1.0,direct
+Germany,Hesse,1.0,direct
+Germany,Arab Slave Traders,1.0,direct
+Germany,Yugoslavia,1.0,direct
+Germany,Greece,1.0,direct
+Germany,New Zealand,1.0,direct
+Germany,Bulgaria,1.0,direct
+Germany,China,1.0,direct
+Germany,Chinese Boxer Rebels,1.0,direct
+Germany,Boxers,1.0,direct
+Germany,Serbia,1.0,direct
+Germany,Tyrolese Rebels,1.0,direct
+Germany,Free French,1.0,direct
+Germany,Canada,1.0,direct
+Germany,South Africa,1.0,direct
+Germany,Poland,1.0,direct
+Germany,Czechoslovakia,1.0,direct
+Germany,Italy,1.0,direct
+Germany,Estonia,1.0,direct
+Germany,Italian Volunteers,1.0,direct
+Germany,Arab Rebels,1.0,direct
+Germany,Sweden,1.0,direct
+Germany,Germany,1.0,direct
+Germany,Portugal,1.0,direct
+Germany,Herero Rebels,1.0,direct
+Germany,Brunswick,1.0,direct
+Germany,Brazil,1.0,direct
+Germany,Nama,1.0,direct
+Germany,Finnish Communists,1.0,direct
+Germany,Hehe Rebels,1.0,direct
+Germany,Finland,1.0,direct
+Germany,Venezuela,1.0,direct
+Germany,Hanover,1.0,direct
+Germany,Norway,1.0,direct
+Germany,Hehe Tribe,1.0,direct
+Germany,Mbunga,1.0,direct
+Germany,Pogoro,1.0,direct
+Germany,Nama Tribe,1.0,direct
+Germany,Herero Tribes,1.0,direct
+Germany,Hereros,1.0,direct
+Germany,Japan,1.0,direct
+Germany,Netherlands,1.0,direct
+Germany,Polish Volunteers,1.0,direct
+Germany,Polish Rebels,1.0,direct
+Germany,Wurtemburg,1.0,direct
+Russia,Iran,1.0,direct
+Russia,France,1.0,direct
+Russia,Hungarian Rebels,1.0,direct
+Russia,Turkey,1.0,direct
+Russia,Dagestan,1.0,direct
+Russia,China,1.0,direct
+Russia,Sweden,1.0,direct
+Russia,Mujahideen,1.0,direct
+Russia,UK,1.0,direct
+Russia,Chechen Rebels,1.0,direct
+Russia,Khanate Of Khokand,1.0,direct
+Russia,Crimean Tatars,1.0,direct
+Russia,Austria,1.0,direct
+Russia,Russian Whites,1.0,direct
+Russia,Poland,1.0,direct
+Russia,Khanate Of Bukhara,1.0,direct
+Russia,Emirate Of Bokhara,1.0,direct
+Russia,Polish Nationalists,1.0,direct
+Russia,Polish Rebels,1.0,direct
+Russia,Japan,1.0,direct
+Russia,Czechoslovak Legion,1.0,direct
+Russia,White Russians,1.0,direct
+Russia,Sardinia,1.0,direct
+Russia,Bulgaria,1.0,direct
+Russia,Swiss Confederation,1.0,direct
+Russia,German Allies,1.0,direct
+Russia,Murids,1.0,direct
+Russia,Tekkes Tribesmen,1.0,direct
+Russia,Netherlands,1.0,direct
+Russia,Finland,1.0,direct
+Russia,Romania,1.0,direct
+Russia,Hafizullah Amin,1.0,direct
+Russia,Cossack Rebels,1.0,direct
+Russia,Czech Legion,1.0,direct
+Russia,Khanate Of Bokhara,1.0,direct
+Russia,Khokand,1.0,direct
+Russia,Buryats,1.0,direct
+Russia,Italian Allies,1.0,direct
+Russia,Naval Mutineers,1.0,direct
+Russia,Bosnian Muslims,1.0,direct
+Russia,Afghan Mujahideen,1.0,direct
+Russia,Pakistan,1.0,direct
+Russia,Eritrean Rebels,1.0,direct
+Russia,Estonia,1.0,direct
+Russia,Egypt,1.0,direct
+Russia,Greece,1.0,direct
+Russia,Afghanistan,1.0,direct
+Russia,Provisional Government,1.0,direct
+Russia,Estonians,1.0,direct
+Russia,Crimean Khanate,1.0,direct
+Russia,Latvia,1.0,direct
+Russia,Polish Legion,1.0,direct
+Russia,Ukrainian Secessionists,1.0,direct
+Russia,Hungarian Revolutionaries,1.0,direct
+Russia,Denmark,1.0,direct
+Russia,Tlingit,1.0,direct
+Russia,Belarussan Cossacks,1.0,direct
+Russia,Austro-Hungary,1.0,direct
+Russia,Boxers,1.0,direct
+Russia,Rebel Cossacks,1.0,direct
+Russia,Lithuanian Rebels,1.0,direct
+Russia,Lithuanian-Byelorussian Rebels,1.0,direct
+Russia,Finnish Whites,1.0,direct
+Iran,Iraq,1.0,direct
+Iran,Turkey,1.0,direct
+Iran,UK,1.0,direct
+Iran,Emirate Of Bokhara,1.0,direct
+Iran,Afghanistan,1.0,direct
+Iran,India,1.0,direct
+Iran,Uzbekistan,1.0,direct
+Iran,Azerbaijan,1.0,direct
+Iran,Qarabagh,1.0,direct
+Iran,Georgia,1.0,direct
+Iraq,France,1.0,direct
+Iraq,UK,1.0,direct
+Iraq,Saudi Arabia,1.0,direct
+Iraq,Egypt,1.0,direct
+Iraq,Syria,1.0,direct
+Iraq,Israel,1.0,direct
+Iraq,Qatar,1.0,direct
+Iraq,Kuwait,1.0,direct
+Iraq,Kurdish Rebels,1.0,direct
+Biafran Rebels,Nigeria,1.0,direct
+UK,Ashanti,1.0,direct
+UK,Mau Mau Rebels,1.0,direct
+UK,Mau Mau,1.0,direct
+UK,Ashanti Rebels,1.0,direct
+UK,France,1.0,direct
+UK,The Mahdiyya,1.0,direct
+UK,Ashanti Kingdom,1.0,direct
+UK,Egypt,1.0,direct
+UK,India,1.0,direct
+UK,Italy,1.0,direct
+UK,Yemen,1.0,direct
+UK,Japan,1.0,direct
+UK,Senussi Rebels,1.0,direct
+UK,Afghanistan,1.0,direct
+UK,Mahsud Tribesmen,1.0,direct
+UK,Turkey,1.0,direct
+UK,Waziri Tribesmen,1.0,direct
+UK,Scots-Irish Rebels,1.0,direct
+UK,Russian Bolsheviks,1.0,direct
+UK,Spain,1.0,direct
+UK,Algiers,1.0,direct
+UK,Vichy France,1.0,direct
+UK,Indian Mutineers,1.0,direct
+UK,Punjab,1.0,direct
+UK,Transvaal,1.0,direct
+UK,Gurkhas,1.0,direct
+UK,Pathan Rebels,1.0,direct
+UK,Netherlands,1.0,direct
+UK,Indian Protestors,1.0,direct
+UK,Denmark,1.0,direct
+UK,Irish Rebels,1.0,direct
+UK,Nawab Of Arcot,1.0,direct
+UK,Indian Allies,1.0,direct
+UK,Ethiopia,1.0,direct
+UK,Mahdists,1.0,direct
+UK,Sikh Punjab,1.0,direct
+UK,Omani Rebels,1.0,direct
+UK,Banu Bu Ali,1.0,direct
+UK,China,1.0,direct
+UK,Nawab Of Banda,1.0,direct
+UK,Mullah Muhamad Abdullah Hassan Of Somaliland,1.0,direct
+UK,Waziri Rebels,1.0,direct
+UK,Burma,1.0,direct
+UK,Canadian Rebels,1.0,direct
+UK,Indonesia,1.0,direct
+UK,Chinese Boxer Rebels,1.0,direct
+UK,Boxers,1.0,direct
+UK,Warlord Zhang Xun,1.0,direct
+UK,Orange Free State,1.0,direct
+UK,Matabeleland,1.0,direct
+UK,Kingdom Of Benin,1.0,direct
+UK,Basutho Kingdom,1.0,direct
+UK,Sudanese Rebels,1.0,direct
+UK,Malay Pirates,1.0,direct
+UK,Emirate Of Nupe,1.0,direct
+UK,Ottawa Indians,1.0,direct
+UK,Xhosa,1.0,direct
+UK,Pro-Boer Foreign Volunteers,1.0,direct
+UK,Maoris,1.0,direct
+UK,Brunei Rebels,1.0,direct
+UK,Fulani Empire,1.0,direct
+UK,Delaware Indians,1.0,direct
+UK,Shawnee Indians,1.0,direct
+UK,Oudh,1.0,direct
+UK,Bengal,1.0,direct
+UK,Ngati Maori,1.0,direct
+UK,Portuguese Miguelites,1.0,direct
+UK,Zulus,1.0,direct
+UK,Hyderabad,1.0,direct
+UK,Chitral,1.0,direct
+UK,Boers,1.0,direct
+UK,Riel Rebels,1.0,direct
+UK,Somaliland Mullah,1.0,direct
+UK,Afridi Rebels,1.0,direct
+UK,Tranjore,1.0,direct
+UK,Seneca Indians,1.0,direct
+UK,Bhutan,1.0,direct
+UK,Bulgaria,1.0,direct
+UK,Somali Rebels,1.0,direct
+UK,Cree Indians,1.0,direct
+UK,Mahdiyya,1.0,direct
+UK,Sudanese Mahdists,1.0,direct
+UK,Somali Islamist Rebels,1.0,direct
+UK,Zulu Kingdom,1.0,direct
+UK,Cherokee Indians,1.0,direct
+UK,Australian Miners,1.0,direct
+UK,Somali Islamists,1.0,direct
+UK,New France,1.0,direct
+UK,Native Allies,1.0,direct
+UK,Xhosa Kingdom,1.0,direct
+UK,Native Americans,1.0,direct
+UK,Jacobites,1.0,direct
+UK,Duchy Of Warsaw,1.0,direct
+UK,Maori,1.0,direct
+UK,Mir Kasim,1.0,direct
+UK,Gheria,1.0,direct
+UK,Tibet,1.0,direct
+UK,Argentina,1.0,direct
+UK,French Settlers,1.0,direct
+UK,Sultanate Of Darfur,1.0,direct
+UK,Jhansi,1.0,direct
+UK,Kingdom Of Kandy,1.0,direct
+UK,Zulu Rebels,1.0,direct
+UK,Austria,1.0,direct
+UK,Hauhau,1.0,direct
+UK,Sindh,1.0,direct
+UK,Emirate Of Ilorin,1.0,direct
+UK,Iraqi Rebels,1.0,direct
+UK,Omani Leftist Rebels,1.0,direct
+UK,Javanese,1.0,direct
+UK,Taliban,1.0,direct
+UK,Satsuma,1.0,direct
+UK,Bana,1.0,direct
+UK,Emirate Of Kano,1.0,direct
+UK,Rebel Maori,1.0,direct
+UK,North Korea,1.0,direct
+UK,The Ottoman Empire,1.0,direct
+UK,Mughal Nawab Of Bengal,1.0,direct
+UK,Nawab Of Madras,1.0,direct
+UK,Kotah Rebels,1.0,direct
+UK,Venezuela,1.0,direct
+UK,Afridi Tribe,1.0,direct
+UK,Orakzai Tribe,1.0,direct
+UK,Salleh Bin Sambas,1.0,direct
+UK,Venice,1.0,direct
+UK,Ngati Haua Maori,1.0,direct
+UK,Hauhau Maori,1.0,direct
+UK,Nepal,1.0,direct
+UK,Pathan Tribes,1.0,direct
+UK,Al Qaeda,1.0,direct
+UK,Poona,1.0,direct
+UK,Indore,1.0,direct
+UK,Sind,1.0,direct
+UK,Ojibwa Indians,1.0,direct
+UK,Afghan Rohillas,1.0,direct
+UK,Hauhau Rebels,1.0,direct
+UK,Baputhi,1.0,direct
+UK,Nagpur,1.0,direct
+UK,Untied States,1.0,direct
+UK,Mandasur,1.0,direct
+UK,Awah,1.0,direct
+UK,Chitrali Tribes,1.0,direct
+UK,Quebecois Rebels,1.0,direct
+UK,Kawiti,1.0,direct
+UK,Hone Heke,1.0,direct
+UK,Sudanese Islamists,1.0,direct
+UK,Miguelites,1.0,direct
+UK,Mayans,1.0,direct
+UK,Chitrali Rebels,1.0,direct
+UK,Shahzada Ali Gauhar,1.0,direct
+UK,Allahabad,1.0,direct
+UK,Nawab Of Bengal,1.0,direct
+UK,Ngati Maniapoto,1.0,direct
+UK,Ngatiawa,1.0,direct
+UK,Banpur,1.0,direct
+UK,Indian Mutiny,1.0,direct
+UK,Bani Bu Ali,1.0,direct
+UK,Qawasim,1.0,direct
+UK,Sokoto Caliphate,1.0,direct
+UK,German Volunteers,1.0,direct
+UK,Oman,1.0,direct
+UK,Iraqi Insurgents,1.0,direct
+UK,Indians Rebels,1.0,direct
+UK,Afro-Caribean Rebels,1.0,direct
+UK,Carib Indians,1.0,direct
+UK,Oneida Indians,1.0,direct
+UK,Greek Irregulars,1.0,direct
+UK,Afridi Tribesmen,1.0,direct
+UK,Orakzai Tribesmen,1.0,direct
+UK,Malibar Pirates,1.0,direct
+UK,Arcot,1.0,direct
+UK,Mohmand Tribesmen,1.0,direct
+UK,Chosu,1.0,direct
+UK,Senussi Bedouin,1.0,direct
+UK,Fulani Sultanate,1.0,direct
+UK,Indonesian Rebels,1.0,direct
+UK,Madagascar,1.0,direct
+UK,Benin,1.0,direct
+UK,Basotho Kingdom,1.0,direct
+UK,Hahau Maori,1.0,direct
+UK,Ngatiawa Maoris,1.0,direct
+UK,Ijebu,1.0,direct
+Chad,Chadian Rebels,1.0,direct
+Chad,Libya,1.0,direct
+Chad,North Chadian Rebels,1.0,direct
+Chadian Rebels,Chadian Government,1.0,direct
+Chadian Rebels,Libya,1.0,direct
+France,Austria,1.0,direct
+France,Dahomey,1.0,direct
+France,Turkey,1.0,direct
+France,Chickasaws,1.0,direct
+France,Pasha Of Acre,1.0,direct
+France,Mexican Liberals,1.0,direct
+France,Spain,1.0,direct
+France,Portugal,1.0,direct
+France,Mamluk Egypt,1.0,direct
+France,Algiers,1.0,direct
+France,Fln,1.0,direct
+France,Wurtemburg,1.0,direct
+France,Hyderabad,1.0,direct
+France,Sicily,1.0,direct
+France,Madagascar,1.0,direct
+France,Netherlands,1.0,direct
+France,India,1.0,direct
+France,Sardinia,1.0,direct
+France,Mamlukes,1.0,direct
+France,Northern Chadian Rebels,1.0,direct
+France,Spanish Rebels,1.0,direct
+France,China,1.0,direct
+France,Mandingos,1.0,direct
+France,Wurttemberg,1.0,direct
+France,Mecklenburg,1.0,direct
+France,Hannover,1.0,direct
+France,Massachussetts,1.0,direct
+France,Chinese Boxer Rebels,1.0,direct
+France,Boxers,1.0,direct
+France,Warlord Zhang Xun,1.0,direct
+France,Brunswick,1.0,direct
+France,Tyrolese Rebels,1.0,direct
+France,Switzerland,1.0,direct
+France,Tunisia,1.0,direct
+France,Morocco,1.0,direct
+France,Mexico,1.0,direct
+France,Viet Minh,1.0,direct
+France,Montenegro,1.0,direct
+France,German Legion,1.0,direct
+France,Saxe-Coburg,1.0,direct
+France,Vendeen Rebels,1.0,direct
+France,Vietnam,1.0,direct
+France,North Korea,1.0,direct
+France,Chickasaw Indians,1.0,direct
+France,Naples,1.0,direct
+France,Bey Of Constantine,1.0,direct
+France,Hesse,1.0,direct
+France,Haitian Rebels,1.0,direct
+France,Druze Rebels,1.0,direct
+France,Allies,1.0,direct
+France,Sweden,1.0,direct
+France,Hanover,1.0,direct
+France,Bulgaria,1.0,direct
+France,Zaia,1.0,direct
+France,Dawi Mani Tribesmen,1.0,direct
+France,Oulad Djerir Tribesmen,1.0,direct
+France,New York,1.0,direct
+France,Virginia,1.0,direct
+France,Nawab Of Arcot,1.0,direct
+France,Syrian Legion Dissidents,1.0,direct
+France,Bedouin,1.0,direct
+France,Hansi,1.0,direct
+France,Papal States,1.0,direct
+France,Tidikelt Tribes,1.0,direct
+France,Abd El Kadir,1.0,direct
+France,Mbumba Rebels,1.0,direct
+France,Chari,1.0,direct
+France,United Kindgom,1.0,direct
+France,Piedmont,1.0,direct
+France,Maine,1.0,direct
+France,Connecticut,1.0,direct
+France,New Hampshire,1.0,direct
+France,Pathet Lao,1.0,direct
+France,French Royalist Rebels,1.0,direct
+France,Mascara,1.0,direct
+France,Kingdom Of Sicily,1.0,direct
+France,Prince Faizal Of Hejaz,1.0,direct
+France,Knights Of St John,1.0,direct
+France,Royalist Rebels,1.0,direct
+France,Abd El Kadr,1.0,direct
+France,Italy,1.0,direct
+France,Algerian Irregulars,1.0,direct
+France,Lithuania,1.0,direct
+France,Redshirts,1.0,direct
+France,Wurrtemburg,1.0,direct
+France,Malagasy Rebels,1.0,direct
+France,Bedouin Rebels,1.0,direct
+France,Chinese Mercenaries,1.0,direct
+France,Vendeens,1.0,direct
+France,Egypt,1.0,direct
+France,Chadian Muslims,1.0,direct
+France,Tukulor Empire,1.0,direct
+France,Baden,1.0,direct
+France,Communard Rebels,1.0,direct
+France,King'S German Legion,1.0,direct
+France,Raja Ananda Raj,1.0,direct
+France,German Volunteers,1.0,direct
+France,Roman Republic,1.0,direct
+France,Untied Kingdom,1.0,direct
+France,Corsican Irregulars,1.0,direct
+France,Haiti,1.0,direct
+France,Chosu,1.0,direct
+France,Berber Tribesmen,1.0,direct
+France,Sikasso,1.0,direct
+France,Abd El Kader,1.0,direct
+France,Bengal,1.0,direct
+France,Syrian Druze Rebels,1.0,direct
+France,Moroccan Tribes,1.0,direct
+France,Lao Rebels,1.0,direct
+France,Tay Son,1.0,direct
+France,Moroccan Berbers,1.0,direct
+France,Arcot,1.0,direct
+France,Taureg,1.0,direct
+France,Barbary Pirates,1.0,direct
+France,Garibaldi'S Redshirts,1.0,direct
+France,Wurtemberg,1.0,direct
+France,Argentina,1.0,direct
+France,Vietminh,1.0,direct
+Austria,Egypt,1.0,direct
+Austria,Hungarian Rebels,1.0,direct
+Austria,Kingdom Of Naples,1.0,direct
+Austria,Italy,1.0,direct
+Austria,Turkey,1.0,direct
+Austria,Spain,1.0,direct
+Austria,China,1.0,direct
+Austria,Chinese Boxer Rebels,1.0,direct
+Austria,Boxers,1.0,direct
+Austria,Serbia,1.0,direct
+Austria,Italian Nationalists,1.0,direct
+Austria,Italian Rebels,1.0,direct
+Austria,Anhalt-Dessau,1.0,direct
+Austria,Sardinia,1.0,direct
+Austria,Piedmont,1.0,direct
+Austria,Denmark,1.0,direct
+Austria,Naples,1.0,direct
+Austria,Genoese Insurgents,1.0,direct
+Austria,Russsia,1.0,direct
+Austria,Hungarian Revolutionaries,1.0,direct
+Austria,Mexican Republicans,1.0,direct
+Austria,Mexican Liberals,1.0,direct
+Austria,Montenegro,1.0,direct
+Austria,Garibaldi'S Redshirts,1.0,direct
+Austria,Hungarian Nationalists,1.0,direct
+Austria,Piedmontese Constitutionalists,1.0,direct
+Austria,Duchy Of Warsaw,1.0,direct
+Austria,Neapolitan Rebels,1.0,direct
+Austria,Modenan Rebels,1.0,direct
+Austria,Kingdom Of Italy,1.0,direct
+Austria,Belgian Brabant,1.0,direct
+Austria,Venetian Republic,1.0,direct
+Austria,Viennese Rebels,1.0,direct
+Turkey,Australia,1.0,direct
+Turkey,Egypt,1.0,direct
+Turkey,Greece,1.0,direct
+Turkey,Bulgaria,1.0,direct
+Turkey,Serbia,1.0,direct
+Turkey,Italy,1.0,direct
+Turkey,Arab Rebels,1.0,direct
+Turkey,House Of Saud,1.0,direct
+Turkey,New Zealand,1.0,direct
+Turkey,Armenia,1.0,direct
+Turkey,Serbian Rebels,1.0,direct
+Turkey,Saudis,1.0,direct
+Turkey,Mamlukes,1.0,direct
+Turkey,Montenegro,1.0,direct
+Turkey,Romania,1.0,direct
+Turkey,Wahhabi Rebels,1.0,direct
+Turkey,Mamluks,1.0,direct
+Turkey,Shaikh Zahir Al Umar Of Jaffa,1.0,direct
+Turkey,Cyprus,1.0,direct
+Turkey,Hercegovinans,1.0,direct
+Turkey,Montenegrans,1.0,direct
+Turkey,Mamluk Egypt,1.0,direct
+Turkey,Wahhabists,1.0,direct
+Israel,Egypt,1.0,direct
+Israel,Syria,1.0,direct
+Israel,Plo,1.0,direct
+Israel,Palestinians,1.0,direct
+Israel,Palestinian Arabs,1.0,direct
+Israel,Arab Forces,1.0,direct
+Israel,Jordan,1.0,direct
+Israel,Arab Legion,1.0,direct
+Israel,Lebanon,1.0,direct
+Israel,Iraqi Irregulars,1.0,direct
+Egypt,Danakil Tribesmen,1.0,direct
+Egypt,Mahdiyya,1.0,direct
+Egypt,Abyssinia,1.0,direct
+Egypt,Wahhabi Rebels,1.0,direct
+Egypt,Sudanese Mahdists,1.0,direct
+Egypt,Bunyoro,1.0,direct
+Egypt,Greece,1.0,direct
+The Mahdiyya,Abyssinia,1.0,direct
+The Mahdiyya,Sudanese Forces,1.0,direct
+Australia,Japan,1.0,direct
+Australia,Italy,1.0,direct
+Australia,Transvaal,1.0,direct
+Australia,North Korea,1.0,direct
+Australia,China,1.0,direct
+Australia,Vietnam,1.0,direct
+Australia,Al Qaeda,1.0,direct
+Australia,Taliban,1.0,direct
+Australia,Orange Free State,1.0,direct
+Mexico,Mexican Rebels,1.0,direct
+Mexico,Texan Rebels,1.0,direct
+Mexico,Texan Rebles,1.0,direct
+Mexico,Yaqui,1.0,direct
+Mexico,Apaches,1.0,direct
+Mexico,Apache Indians,1.0,direct
+Mexico,Texas,1.0,direct
+Mexico,Rebel General Moctezuma,1.0,direct
+Mexico,Diaz Rebels,1.0,direct
+Mexico,Escobar Rebels,1.0,direct
+Mexico,Pancho Villa Rebels,1.0,direct
+Mexico,Costa Rican Republicans,1.0,direct
+Mexico,Mexican Federalist Rebels,1.0,direct
+Mexico,Spain,1.0,direct
+Mexico,Governor Santa Anna,1.0,direct
+Mexico,Mexican Liberals,1.0,direct
+Mexico,Santa Anna Rebels,1.0,direct
+Mexican Rebels,Spain,1.0,direct
+Mexican Rebels,Mexican Monarchists,1.0,direct
+Mexican Rebels,Mexican Government,1.0,direct
+Mexican Rebels,Mexican Conservatives,1.0,direct
+Mexican Liberals,Mexican Conservatives,1.0,direct
+Mexican Liberals,Mexican Government,1.0,direct
+Mexican Liberals,Mexican Reactionaries,1.0,direct
+Mexican Liberals,Belgium,1.0,direct
+Ashanti Kingdom,Denmark,1.0,direct
+Brazil,Paraguay,1.0,direct
+Brazil,Argentina,1.0,direct
+Brazil,Canudos,1.0,direct
+Brazil,Argentinian Government,1.0,direct
+Brazil,Uruguayan Rebels,1.0,direct
+Brazil,Portugal,1.0,direct
+Brazil,Uruguayan Colorados,1.0,direct
+Brazil,Uruguay,1.0,direct
+Paraguay,Bolivia,1.0,direct
+Paraguay,Argentina,1.0,direct
+Paraguay,Uruguay,1.0,direct
+Paraguay,Uruguya,1.0,direct
+Greece,Greek Muslims,1.0,direct
+Greece,Italy,1.0,direct
+Greece,Greek Communists,1.0,direct
+Greece,Greek Communist Rebels,1.0,direct
+Greece,Bulgaria,1.0,direct
+Greece,Mamluke Egypt,1.0,direct
+Greece,Albanian Mercenaries,1.0,direct
+Spain,American 'Filibusters,1.0,direct
+Spain,Spain,1.0,direct
+Spain,Spanish Rebels,1.0,direct
+Spain,Algiers,1.0,direct
+Spain,Rif Rebels,1.0,direct
+Spain,Portugal,1.0,direct
+Spain,Spanish Government,1.0,direct
+Spain,Chilean Rebels,1.0,direct
+Spain,Venezuelan Rebels,1.0,direct
+Spain,Peruvian Rebels,1.0,direct
+Spain,Spanish Liberals,1.0,direct
+Spain,British Legion,1.0,direct
+Spain,Liberals,1.0,direct
+Spain,Argentinian Rebels,1.0,direct
+Spain,Cuban Rebels,1.0,direct
+Spain,Dom Miguel,1.0,direct
+Spain,Colombian Rebels,1.0,direct
+Spain,Philippine Rebels,1.0,direct
+Spain,Cristinos,1.0,direct
+Spain,Venezuelan War Of Independence,1.0,direct
+Spain,Sardinia,1.0,direct
+Spain,Floridian Rebels,1.0,direct
+Spain,Christinos,1.0,direct
+Spain,Georgia,1.0,direct
+Spain,Colony Of Georgia,1.0,direct
+Spain,Peru,1.0,direct
+Spain,Morocco,1.0,direct
+Spain,Argentine Rebels,1.0,direct
+Spain,Rifs,1.0,direct
+Spain,Navajo,1.0,direct
+Spain,Inca,1.0,direct
+Spain,Vietnam,1.0,direct
+Spain,Filippino Rebels,1.0,direct
+Spain,Western Saharan Rebels,1.0,direct
+Spain,Chile,1.0,direct
+Spain,Duchy Of Warsaw,1.0,direct
+Spain,Commanche,1.0,direct
+Spain,International Brigades,1.0,direct
+Spain,Italy,1.0,direct
+Spain,Ecuadorian Rebels,1.0,direct
+Spain,Peruvian Indians,1.0,direct
+Spain,Cuban Revolutionaries,1.0,direct
+Spain,Philippines,1.0,direct
+Spain,American Filibusters,1.0,direct
+Spain,El Salvador,1.0,direct
+Spain,Rif Tribesmen,1.0,direct
+Spain,Yaqui,1.0,direct
+Spain,Texan Republicans,1.0,direct
+Spain,Algeria,1.0,direct
+Spain,Republicans,1.0,direct
+Spain,Texan Rebels,1.0,direct
+Spain,Indian Allies,1.0,direct
+Spain,Filipino Rebels,1.0,direct
+Spain,Katipunero Rebels,1.0,direct
+Spain,Argentina,1.0,direct
+Spain,Polish Volunteers,1.0,direct
+Spain,Riffian Rebels,1.0,direct
+Spain,Bolivian Rebels,1.0,direct
+Spain,Peruvian Indian Rebels,1.0,direct
+Spain,Venezuelan Patriots,1.0,direct
+Spain,American Citizens,1.0,direct
+Spain,British Subjects,1.0,direct
+Poona,Peshwa Ragunath Rao,1.0,direct
+India,Ismail Beg,1.0,direct
+India,Rohillas,1.0,direct
+India,Maratha Governor Of Agra,1.0,direct
+India,Mughals,1.0,direct
+India,Arcot,1.0,direct
+India,Indian Allies,1.0,direct
+India,Afghanistan,1.0,direct
+India,Portugal,1.0,direct
+India,Untied Kingdom,1.0,direct
+India,Pakistan,1.0,direct
+India,India,1.0,direct
+India,China,1.0,direct
+India,Gurkhas,1.0,direct
+India,Pathans,1.0,direct
+India,Gheria,1.0,direct
+India,Nepalese Gurkhas,1.0,direct
+India,Kashmiri Insurgents,1.0,direct
+India,Hansi,1.0,direct
+India,Bengal,1.0,direct
+India,Mughal Nawab Of Bengal,1.0,direct
+India,Hyderabad,1.0,direct
+India,Jaipur,1.0,direct
+India,Jodpur,1.0,direct
+India,Udaipur,1.0,direct
+India,Rajput Principalities,1.0,direct
+India,Rajputs,1.0,direct
+India,Kashmiri Tribesmen,1.0,direct
+India,Pro-Pakistan Tribesmen,1.0,direct
+India,Malibar Pirates,1.0,direct
+India,Savanur,1.0,direct
+India,Muzaffar Khan Gani,1.0,direct
+India,Kashmiri Muslims,1.0,direct
+India,Kashmiri Muslim Rebels,1.0,direct
+Italy,Ethiopia,1.0,direct
+Italy,Sudan,1.0,direct
+Italy,Albania,1.0,direct
+Italy,Senussi Rebels,1.0,direct
+Italy,Abyssinia,1.0,direct
+Italy,Redshirts,1.0,direct
+Italy,Spanish Rebels,1.0,direct
+Italy,China,1.0,direct
+Italy,Chinese Boxer Rebels,1.0,direct
+Italy,Boxers,1.0,direct
+Italy,South Africa,1.0,direct
+Italy,Rebels Under Gabriele D'Annunzio,1.0,direct
+Italy,International Brigades,1.0,direct
+Italy,Venezuela,1.0,direct
+Italy,New Zealand,1.0,direct
+Italy,Canada,1.0,direct
+Italy,Arab Forces,1.0,direct
+Italy,Arabs,1.0,direct
+Italy,Bulgaria,1.0,direct
+Ethiopia,Ethiopian Rebels,1.0,direct
+Ethiopia,Eritrea,1.0,direct
+Ethiopia,Oromo Rebels,1.0,direct
+Ethiopia,Eritrean Rebels,1.0,direct
+Ethiopia,Somalia,1.0,direct
+Ethiopia,Tigrayan Rebels,1.0,direct
+Ethiopia,Mahdists,1.0,direct
+Ethiopia,Oromo,1.0,direct
+Yemen,Democratic Republic Of Yemen,1.0,direct
+Yemen,Saudi Arabia,1.0,direct
+Yemen Government,Yemen Rebels,1.0,direct
+Japan,China,1.0,direct
+Japan,Republic Of Formosa,1.0,direct
+Japan,Chinese Boxer Rebels,1.0,direct
+Japan,Boxers,1.0,direct
+Japan,Warlord Zhang Xun,1.0,direct
+Japan,Netherlands,1.0,direct
+Japan,New Zealand,1.0,direct
+Japan,Canada,1.0,direct
+Japan,Satsuma,1.0,direct
+Japan,Philippines,1.0,direct
+Japan,Saga Samurai Rebels,1.0,direct
+Japan,Saiga Takamori,1.0,direct
+Japan,Shogitai Rebels,1.0,direct
+Japan,Pro-Tokugawa Aizu,1.0,direct
+Comanche Indians,Texas,1.0,direct
+Cheyenne Indians,Pawnee Indians,1.0,direct
+Cheyenne Indians,Pawnee Scouts,1.0,direct
+Bulgaria,Serbia,1.0,direct
+Bulgaria,Romania,1.0,direct
+Serbia,Croatia,1.0,direct
+Serbia,Nato,1.0,direct
+Serbia,Kosovar Albanian Rebels,1.0,direct
+Serbia,Bosnian Muslims,1.0,direct
+Sudan,Mahdists,1.0,direct
+Texan Rebels,Mexican,1.0,direct
+Constitutionalists,Conventionists,1.0,direct
+Constitutionalists,Conventionalists,1.0,direct
+Constitutionalists,Federalists,1.0,direct
+Mexican Government,Pancho Villa Rebels,1.0,direct
+Mexican Government,Zapatistas,1.0,direct
+Pancho Villa Rebels,Civilians,1.0,direct
+Afghanistan,Mujahideen,1.0,direct
+Afghanistan,Shah Shuja,1.0,direct
+Afghanistan,Punjab,1.0,direct
+Afghanistan,Sikh Punjab,1.0,direct
+Afghanistan,Afghan Rebels,1.0,direct
+Afghanistan,Baluchistan,1.0,direct
+Afghanistan,Al Qaeda,1.0,direct
+Afghanistan,Taliban,1.0,direct
+Afghanistan,Qajar,1.0,direct
+China,China,1.0,direct
+China,Kuomintang,1.0,direct
+China,Tibet,1.0,direct
+China,South Korea,1.0,direct
+China,Chinese Allies,1.0,direct
+China,Chinese Rebels,1.0,direct
+China,Chinese Republican Rebels,1.0,direct
+China,Manchukuo,1.0,direct
+China,United Nations,1.0,direct
+China,Mongols,1.0,direct
+China,Canada,1.0,direct
+China,Vietnam,1.0,direct
+China,Northern Warlord Sun Zhuanfang,1.0,direct
+China,Yan Xishan,1.0,direct
+Finnish Whites,Russian Bolsheviks,1.0,direct
+Finnish Whites,Finnish Reds,1.0,direct
+Russian Bolsheviks,Finland,1.0,direct
+Russian Bolsheviks,Russian Whites,1.0,direct
+Sweden,Denmark,1.0,direct
+Portugal,Dom Miguel,1.0,direct
+Portugal,Guarani Rebels,1.0,direct
+Portugal,Guinean Rebels,1.0,direct
+Portugal,Brazilian Rebels,1.0,direct
+Portugal,Oman,1.0,direct
+Portugal,Mombassa,1.0,direct
+Portugal,Uruguay,1.0,direct
+Mexican Federalists,Mexican Centralists,1.0,direct
+Mexican Centralists,American-Mexican Rebels,1.0,direct
+Spanish Rebels,Pro-Napoleon Spanish Government,1.0,direct
+Ragunath Rao,Madhav Rao,1.0,direct
+Ragunath Rao,Maratha Ministers Of Poona,1.0,direct
+Madhav Rao,Hyderabad,1.0,direct
+Hyderabad,Arcot,1.0,direct
+Hyderabad,Tukaji Hulkar,1.0,direct
+Hyderabad,Berar,1.0,direct
+Hyderabad,Savanur,1.0,direct
+Hyderabad,Muzaffar Khan Gani,1.0,direct
+Spanish Carlists,Spanish Liberals,1.0,direct
+Batista Forces,Castro Forces,1.0,direct
+Aflonso V,Duke Of Coimbra,1.0,direct
+Algiers,Netherlands,1.0,direct
+Netherlands,Belgium,1.0,direct
+Netherlands,Belgian Rebels,1.0,direct
+Netherlands,Aceh,1.0,direct
+Netherlands,Bali,1.0,direct
+Netherlands,Belelung,1.0,direct
+Netherlands,Rebel Mangkubumi,1.0,direct
+Netherlands,Indonesian Rebels,1.0,direct
+Netherlands,Chosu,1.0,direct
+Netherlands,Prussian Rebels,1.0,direct
+Netherlands,Bandam Sultanate,1.0,direct
+Netherlands,Xhosa,1.0,direct
+Netherlands,Indonesia,1.0,direct
+Vichy France,Free France,1.0,direct
+Vichy France,Arab Legion,1.0,direct
+Indian Mutineers,Sikh Allies,1.0,direct
+Bolivia,Peru,1.0,direct
+Bolivia,Chile,1.0,direct
+Mujahideen,Afghan Government,1.0,direct
+Mujahideen,Afghan Communists,1.0,direct
+Punjab,Pathans,1.0,direct
+Punjab,Baluchis,1.0,direct
+Punjab,Bhawalpur,1.0,direct
+Punjab,Kabul,1.0,direct
+Fulani,Kingdom Of Gobir,1.0,direct
+Transvaal,Rhodesia,1.0,direct
+Mexican Republicans,Mexican Imperialists,1.0,direct
+Denmark,Schleswig Germans,1.0,direct
+Denmark,Holstein Germans,1.0,direct
+Denmark,Hannover,1.0,direct
+Denmark,Schleswig,1.0,direct
+Denmark,Holstein,1.0,direct
+Denmark,German Confederation,1.0,direct
+Denmark,Ethnic German Rebels,1.0,direct
+Denmark,Schleswig And Holstein Rebels,1.0,direct
+Denmark,Rebel Duchy Of Schleswig,1.0,direct
+Denmark,Rebel Duchy Of Holstein,1.0,direct
+Denmark,Duchy Of Schleswig,1.0,direct
+Denmark,Duchy Of Holstein,1.0,direct
+Syria,Lebanese Christian Militia,1.0,direct
+Syria,Palestinians,1.0,direct
+Ngqika,Ndlambe,1.0,direct
+Morocco,Algeria,1.0,direct
+Morocco,Saharan Rebels,1.0,direct
+Morocco,Polsario,1.0,direct
+Morocco,Western Saharan Rebels,1.0,direct
+Morocco,Polisario,1.0,direct
+Morocco,Polisaro,1.0,direct
+Morocco,Polisario Rebels,1.0,direct
+Piedmont,Papal States,1.0,direct
+Piedmont,Naples,1.0,direct
+Piedmont,Piedmontese Constitutionalists,1.0,direct
+Papal States,Redshirts,1.0,direct
+Papal States,Garibaldi'S Redshirts,1.0,direct
+Chile,Peru,1.0,direct
+Chile,Peru-Bolivian Confederation,1.0,direct
+Chile,Chilean Liberal Rebels,1.0,direct
+Chile,Peruvian-Bolivian Confederation,1.0,direct
+Chile,Royalist Guerillas,1.0,direct
+Chile,Royalist Rebels,1.0,direct
+Chile,Huancavelia Rebels,1.0,direct
+Peru,Colombia,1.0,direct
+French Revolutionary Government,Vendeen Rebels,1.0,direct
+Venezuelan Rebels,Venezuelan Government,1.0,direct
+Venezuelan Rebels,Venezuela,1.0,direct
+Venezuelan Rebels,Colombia,1.0,direct
+Vietnam,Vietnam,1.0,direct
+Vietnam,South Korea,1.0,direct
+Vietnam,Vietcong,1.0,direct
+Vietnam,Qing,1.0,direct
+Vietnam,Laos,1.0,direct
+Vietnam,Laotian Anti-Communists,1.0,direct
+Vietnam,Thailand,1.0,direct
+Vietnam,Vietnamese Levies,1.0,direct
+Vietnam,Cambodian Royalists,1.0,direct
+Vietnam,Khmer Rouge,1.0,direct
+Comanches,Texas,1.0,direct
+Belgium,Congolese Leftists,1.0,direct
+Apaches,Pima Indians,1.0,direct
+Apaches,Maricopa Indians,1.0,direct
+Guatemala,El Salvador,1.0,direct
+Guatemala,Honduras,1.0,direct
+Guatemala,American Filibusters,1.0,direct
+Guatemala,Guatemalan Rebels,1.0,direct
+El Salvador,Honduras,1.0,direct
+El Salvador,Central American Federation,1.0,direct
+El Salvador,Nicaragua,1.0,direct
+El Salvador,Salvadoran Rebels,1.0,direct
+Argentina,Mapuche Rebels,1.0,direct
+Argentina,Uruguayan Liberals,1.0,direct
+Argentina,Argentinian Unitarist Rebels,1.0,direct
+Argentina,Uruguay,1.0,direct
+Argentina,Uruguayan Liberal Rebels,1.0,direct
+Argentina,Federalist Rebels,1.0,direct
+Argentina,Paraguayan Rebels,1.0,direct
+Argentina,Pampas Indians,1.0,direct
+Argentina,Joaquin Madariaga,1.0,direct
+Argentina,Native Argentine Rebels,1.0,direct
+Argentina,Argentine Rebels,1.0,direct
+Argentina,Argentine Federalist Rebels,1.0,direct
+Argentina,Mapuche,1.0,direct
+Colombia,Colombian Rebels,1.0,direct
+Colombia,Ecuador,1.0,direct
+Colombia,Colonel Salvador Cordoba'S Rebels,1.0,direct
+Colombia,Federalist Rebels,1.0,direct
+Colombia,North Korea,1.0,direct
+Colombia,Colombian Liberal Rebels,1.0,direct
+Colombia,Colombian Federalist Rebels,1.0,direct
+Colombian Rebels,Colombian Government,1.0,direct
+Peruvian Government,Conservative Rebels,1.0,direct
+Conservative Rebels,Colombian Government,1.0,direct
+Conservative Rebels,Liberal Government,1.0,direct
+Romania,Hungary,1.0,direct
+Indian Allies,New York,1.0,direct
+Liberals,Conservatives,1.0,direct
+Liberals,Legitimists,1.0,direct
+Argentinian Rebels,Pro-Spanish Guerillas,1.0,direct
+Argentinian Rebels,Argentinian Government,1.0,direct
+Uruguayan Liberals,Uruguayan Conservatives,1.0,direct
+Cuban Rebels,Pro-Spanish Negroes,1.0,direct
+Cuban Rebels,Cuban Government,1.0,direct
+Cuban Rebels,Cuba,1.0,direct
+Sioux,Pawnee,1.0,direct
+Sheikh Ali Khan Zand,Mohammad Hasan Khan Of Qajar,1.0,direct
+Mohammad Hasan Khan,Zands,1.0,direct
+Mohammad Hasan Khan,Regent Karim Khan Zand,1.0,direct
+Zands,Turkomans,1.0,direct
+Paraguayan Government,Paraguayan Rebels,1.0,direct
+Northern Chadian Rebels,Chadian Government,1.0,direct
+Honduras,Nicaragua,1.0,direct
+Honduras,Honduran Rebels,1.0,direct
+Honduras,Central American Federation,1.0,direct
+Honduras,General Joaqin Rivera,1.0,direct
+Honduras,Filibusters,1.0,direct
+Creek Indians,Seminole Indians,1.0,direct
+Mon,Toungoo,1.0,direct
+Mon,Chief Alaungpaya,1.0,direct
+Siam,Burma,1.0,direct
+Siam,Laos,1.0,direct
+Siam,Tay Son,1.0,direct
+Burma,Qing,1.0,direct
+Dominican Republic,Haiti,1.0,direct
+Omani Rebels,Oman,1.0,direct
+Banu Bu Ali,Muscat,1.0,direct
+Yugoslavia,Croatia,1.0,direct
+Mandingos,Keniera,1.0,direct
+Mandingos,Kenedougou,1.0,direct
+Texas,Kickapoo Indians,1.0,direct
+Texas,Cherokee,1.0,direct
+Texas,Mexican Insurrectionists,1.0,direct
+Texas,Cherokee Indians,1.0,direct
+Texas,Kichai Indians,1.0,direct
+Texas,Cado Indians,1.0,direct
+Kuomintang,Zhang Zuolin,1.0,direct
+Kuomintang,Warlord Zhang Zuolin,1.0,direct
+Kuomintang,Warlord Sun Zhuanfang,1.0,direct
+Kuomintang,General Ye Kaixin,1.0,direct
+Kuomintang,Sun Chuanfung Of Jiangxi,1.0,direct
+Kuomintang,Sun Zhuanfang,1.0,direct
+Kuomintang,Wu Beifu,1.0,direct
+Kuomintang,Warlord Chiang Xueliang,1.0,direct
+Kuomintang,Warlord Sun Zuanfang,1.0,direct
+Kuomintang,Zhang Zongchang,1.0,direct
+Zhang Zuolin,Lu Zhonglin,1.0,direct
+Zhang Zuolin,Guo Songling,1.0,direct
+Colombian Patriots,Colombian Royalists,1.0,direct
+Colombian Royalists,Colombian Republicans,1.0,direct
+Cristinos,Carlist Rebels,1.0,direct
+Argentine Rebels,Argentine Government,1.0,direct
+Argentine Rebels,Argentinian Government,1.0,direct
+Argentine Government,Argentine Porteno Forces,1.0,direct
+Argentine Government,Argentine Unitarists,1.0,direct
+Kickapoo Indians,Tonkawa Indians,1.0,direct
+Cuba,Cuban Anticommunist Rebels,1.0,direct
+Cuba,Unita,1.0,direct
+Cuba,South Africa,1.0,direct
+Cuba,Somalia,1.0,direct
+Irish Free State,Irish Republican Rebels,1.0,direct
+Irish Free State,Irish Republicans,1.0,direct
+Irish Free State,Anti Treaty Ira,1.0,direct
+Irish Free State,Anti-Treaty Ira,1.0,direct
+Republican China,Warlord Zhang Xun,1.0,direct
+Russian Whites,Ukranian Anarchists,1.0,direct
+Poland,Czechoslovakia,1.0,direct
+Italian Nationalists,Naples,1.0,direct
+Pakistan,Bengali Rebels,1.0,direct
+Seminole Indians,2Nd Seminole Indian War,1.0,direct
+Apache Indians,Tarahumara Indians,1.0,direct
+Bosnia-Hercegovnia,Republika Serbska,1.0,direct
+Republika Serbska,Croatia,1.0,direct
+Republika Serbska,Nato,1.0,direct
+Republika Serbska,Un,1.0,direct
+Republika Serbska,Bosnia-Hercegovina,1.0,direct
+Republika Serbska,Bosnia And Hercegovina,1.0,direct
+Croatia,Canada,1.0,direct
+Croatia,Croatian Serbs,1.0,direct
+Boers,Zulu Kingdom,1.0,direct
+Boers,Zulu Empire,1.0,direct
+Boers,Xhosa,1.0,direct
+Boers,Matabele,1.0,direct
+Boers,Mandlakazi Zulus,1.0,direct
+North Korea,Republic Of Korea,1.0,direct
+North Korea,South Korea,1.0,direct
+North Korea,United Nations,1.0,direct
+North Korea,Canada,1.0,direct
+South Africa,Zulu Rebels,1.0,direct
+South Africa,Mpla,1.0,direct
+Zulu Rebels,Pro-British Zulus,1.0,direct
+Moreno Faction,Franco Faction,1.0,direct
+Colombian Government,Rebels Under General Melo,1.0,direct
+Colombian Government,Colombian Conservative Rebels,1.0,direct
+Colombian Government,General Obando,1.0,direct
+Colombian Government,Rebel General Obando,1.0,direct
+Forces Of President De Mosquera,Forces Of President Calvo,1.0,direct
+Xhosa,Dutch Cape Colony,1.0,direct
+Xhosa,Mfengu,1.0,direct
+Republika Srpska,Bosnia And Hercegovina,1.0,direct
+Republika Srpska,Croatian Republic Of Herzeg-Bosnia,1.0,direct
+Republika Srpska,Bosnia-Hercegovina,1.0,direct
+Republika Srpska,Nato,1.0,direct
+Bosnia And Hercegovina,Croatian Republic Of Herzeg-Bosnia,1.0,direct
+Canada,Cree Indians,1.0,direct
+Canada,Quebecois Rebels,1.0,direct
+Czechoslovakia,Hungary,1.0,direct
+Brunei Rebels,Brunei,1.0,direct
+Saudi Arabia,Kuwait,1.0,direct
+Hungary,Habsburg Royalists,1.0,direct
+Colombian Conservative Rebels,Colombian Liberal Government,1.0,direct
+Saudis,Rashidis,1.0,direct
+Saudis,Hashemites,1.0,direct
+Saudis,Ikhwan Brotherhood,1.0,direct
+Saudis,Ikhwan Rebels,1.0,direct
+Rashidis,Qasim,1.0,direct
+Indonesian Government,Sumatran Rebels,1.0,direct
+Bengal,Shahzada Ali Gauhar,1.0,direct
+Bengal,Allahabad,1.0,direct
+Argentinain Unitarists,Argentinian Federalists,1.0,direct
+Argentinian Federalists,Argentinian Unitarists,1.0,direct
+Fructuosa Rivers,Argentine Federalists,1.0,direct
+Argentine Federalists,Argentine Unitarists,1.0,direct
+Argentine Federalists,Buenos Aries,1.0,direct
+Uruguyan Conservative Rebels,Uruguyan Government,1.0,direct
+Naples,Sicilian Rebels,1.0,direct
+Naples,Garibaldi'S Redshirts,1.0,direct
+Naples,Garibaldi'S Rebels,1.0,direct
+Chilean Presidency,Chilean Congress,1.0,direct
+Papago Apache,Camp Grant Apache,1.0,direct
+Viet Minh,Laos,1.0,direct
+Hannoverians,Jacobites,1.0,direct
+Jacobites,Hanoverians,1.0,direct
+Peruvian Constitutionalists,Manuel De Vivanco'S Army,1.0,direct
+Supporters Of Oribe,Supporters Of Ribera,1.0,direct
+Uruguay,Argentinian Government,1.0,direct
+Uruguay,Uruguayan Rebels,1.0,direct
+Montenegro,Scutari,1.0,direct
+Chilean Liberal Rebels,Chilean Conservative Rebels,1.0,direct
+Zulus,Ndwandwe,1.0,direct
+Zand,Bakhtiyar,1.0,direct
+Zhili,Fengtian,1.0,direct
+Zhili,Manchuria,1.0,direct
+Zhili,Anhui,1.0,direct
+Nadir Shah,Habibullah Khan,1.0,direct
+Manuel De Rosas,Unitarist Rebels,1.0,direct
+White Russians,Mongolian Nationalists,1.0,direct
+Huerta Regime,Constitutionalist Rebels,1.0,direct
+Nicaragua,American Filibusters,1.0,direct
+Honduran Rebels,Honduran Government,1.0,direct
+Miguelite Rebels,Portuguese Government,1.0,direct
+Central American Federation,Liberal Rebels,1.0,direct
+Central American Federation,Salvadoran Liberals,1.0,direct
+Central American Federation,American Filibusters,1.0,direct
+Chilean Congressists,Chilean Presidentialists,1.0,direct
+Chilean Presidentialists,Chilean Congressist,1.0,direct
+Venezuelan Federalists,Venezuelan Centralists,1.0,direct
+Mpla,Unita,1.0,direct
+Inca,Spanish Settlers,1.0,direct
+American Wolfers,Assiniboine Indians,1.0,direct
+Baji Rao,Trimbak Rao,1.0,direct
+Nizam-Ul-Mulk,Nasir Jang,1.0,direct
+Regent Ali Ii Of Ethiopia,Wube Haile Maryam,1.0,direct
+Regent Ali Ii Of Ethiopia,Governor Of Tigray,1.0,direct
+Palestinians,Lebanese Christian Militias,1.0,direct
+Cayuse Indians,Whitman Family,1.0,direct
+Greek Government,Greek Communists,1.0,direct
+Greek Government,Greek Communist Rebels,1.0,direct
+Peshwa Madhav Rao,Raghunath Rao,1.0,direct
+Somalia,Isaaq Rebels,1.0,direct
+Somali Rebels,Siad Barre Government,1.0,direct
+Cree Indians,British Settlers,1.0,direct
+United Nations,Katanga,1.0,direct
+Colorados,Blancos,1.0,direct
+Castro Supporters,Batista Supporters,1.0,direct
+Somali Islamist Rebels,Somali Militia,1.0,direct
+Cherokee Indians,South Carolina,1.0,direct
+Cherokee Indians,North Carolina,1.0,direct
+Pathans,Mughal Wazir Of Delhi,1.0,direct
+Hariana,Rajputs,1.0,direct
+New York,New France,1.0,direct
+New York,Native Americans,1.0,direct
+Virginia,Native Allies,1.0,direct
+Virginia,Pawnee Indians,1.0,direct
+Native Americans,Legitimists,1.0,direct
+British Settlers,Maori,1.0,direct
+Imperial Army,Shogunal Army,1.0,direct
+Commanche,Pueblos,1.0,direct
+Maori,Maori Allies,1.0,direct
+Maori,Hauhau,1.0,direct
+Haryana,Sindia,1.0,direct
+Abdur Rahman,Ishaq Khan,1.0,direct
+Abdur Rahman,Amir Sher Ali,1.0,direct
+Abdur Rahman,Ayub Khan,1.0,direct
+Governor Of Bihar,Nawab Of Bengal,1.0,direct
+Mir Kasim,Mir Jafar,1.0,direct
+Zahman Shah,Mahmud Mirza,1.0,direct
+Loyal Cantons,Sonderbund,1.0,direct
+Bosnia-Hercegovina,Croatian Republic Of Herzeg Bosnia,1.0,direct
+Meiji Japan,Republic Of Goryokaku,1.0,direct
+Filibusters,Legitimists,1.0,direct
+Filibusters,Central American Allies,1.0,direct
+Filibusters,Costa Rica,1.0,direct
+Legitimists,American Filibusters,1.0,direct
+Qing,Chinese Republicans,1.0,direct
+Finland,Finnish Communists,1.0,direct
+Finnish Communists,Finnish Anti-Communists,1.0,direct
+Khan Brothers,Ahmad Sher Ali,1.0,direct
+Wu Beifu,Nationalists,1.0,direct
+Maori Allies,Rebel Maori,1.0,direct
+Maori Allies,Hauhau Maori,1.0,direct
+Maori Allies,Hauhau Rebels,1.0,direct
+Diaz Rebels,Federalists,1.0,direct
+Gwalior,Indore,1.0,direct
+Indore,Peshwa,1.0,direct
+Mamluks,Shaikh Zahir Al Umar Of Jaffa,1.0,direct
+Zionists,Arabs,1.0,direct
+Omani Leftist Rebels,Oman,1.0,direct
+Oman,Pate,1.0,direct
+Oman,Muscat,1.0,direct
+Mahmud Shah,Zaman Shah,1.0,direct
+Mahmud Shah,Dost Mohammad Barakzai,1.0,direct
+Mahmud Shah,Shah Shujah,1.0,direct
+Amir Sher Ali,Azim Khan,1.0,direct
+Muhammad Nadir Khan,Habibullah Kalakani,1.0,direct
+Afghan Marxists,President Mohammad Daoud,1.0,direct
+Hafizullah Amin,Babrak Kamal,1.0,direct
+Afghan Mujahideen,Afghan Communists,1.0,direct
+Taliban,Ahmed Shah Masud,1.0,direct
+Taliban,Gulbudin Hekmatyar,1.0,direct
+Taliban,Northern Alliance,1.0,direct
+Northern Alliance,Al Qaeda,1.0,direct
+Tanzania,Uganda,1.0,direct
+Satsuma,Choshu,1.0,direct
+Khost,Azerbaijan,1.0,direct
+Azerbaijan,Fath Ali Khan Afshar,1.0,direct
+Azerbaijan,Shahbaz Khan Don-         Boli,1.0,direct
+Azerbaijan,Qajar,1.0,direct
+Dost Mohammad,Shah Shujar,1.0,direct
+Matabele,Boer,1.0,direct
+Mohammad Hassan Khan Of Qajar,Karim Zand,1.0,direct
+Kamehameha,Kalanikupulu,1.0,direct
+Kamehameha,Kiwalao,1.0,direct
+Regent Karim Khan,Ali Mardan Khan,1.0,direct
+Aga Mohammad Khan Of The Qajar,Shah Lutf Ali,1.0,direct
+Sher Ali,Amin Khan,1.0,direct
+Sher Ali,Sharif Khan,1.0,direct
+Sher Ali,Azim Khan,1.0,direct
+Buryats,Mongolian Nationalists,1.0,direct
+Choshu,Aizu,1.0,direct
+Choshu,Hitotsubashi,1.0,direct
+American Filibusters,Central American Alliance,1.0,direct
+Federalists,Unitarists,1.0,direct
+Federalists,Centralists,1.0,direct
+Federalists,Rebels,1.0,direct
+Former President Jose Maria Medina,President Ponciano Levia,1.0,direct
+Venezuela,Liberating Revolution' Rebels,1.0,direct
+Venezuela,Venezuelan Leftists,1.0,direct
+Venezuela,Venezuelan Liberal Rebels,1.0,direct
+Mohammad Kasan Khan Of Qajar,Azad Khan Of Afghanistan,1.0,direct
+Mahadji Sindia,General Hukaji Tolkar,1.0,direct
+Laos,Pathet Lao,1.0,direct
+Former President Ramon Castilla,President Jose Maria Echenique,1.0,direct
+Carrera Faction,O'Higgins Faction,1.0,direct
+Laotian Anti-Communists,Laotian Communists,1.0,direct
+Laotian Communists,Thailand,1.0,direct
+Laotian Communists,Laotian Rightists,1.0,direct
+New Hampshire,Abenaki,1.0,direct
+Feng Yuxiang,General Yang Zhigong,1.0,direct
+Feng Yuxiang,Li Jinglin,1.0,direct
+Hauhau Maori,Pro-British Maori,1.0,direct
+Hauhau Maori,Ngati Hau Maori,1.0,direct
+Hauhau Maori,Arawa Maori,1.0,direct
+Former President Tomas Cipriano De Mos-     Quera Of Cauca,Mariano Ospina,1.0,direct
+Prince Mpande,King Dingane,1.0,direct
+Fath Ali Khan Afshar,Kurdistan,1.0,direct
+Kurdistan,Shahbaz Khan Don-         Boli,1.0,direct
+General Jose Manuel Hernandez,President Juaqin Crespo,1.0,direct
+Pro-British Maori,Hono Heke,1.0,direct
+King Shaka,King Zwide Of The Ndwandwe,1.0,direct
+Jose        Vicente Rocafuerte,General Jose Felix Valdivieso,1.0,direct
+Regent Ragunath Rao,Patwardhans,1.0,direct
+Pate,Mombassa,1.0,direct
+French Republicans,French Royalists,1.0,direct
+Mormons,White Settlers,1.0,direct
+White Settlers,Pauite Indians,1.0,direct
+White Settlers,Mingo Indians,1.0,direct
+Mandlakazi Zulu,Usuthu Zulu,1.0,direct
+Presidential Claimant       Manuel Bonilla,Former       President Terencio Sierra,1.0,direct
+Chinese Mercenaries,Vietnamese Levies,1.0,direct
+Laotian Rightists,Laotian Neutralists,1.0,direct
+General Juan Gallo Lavalle,Governor Manuel Dorrego,1.0,direct
+Prince Cetshwayo,Prince Mbulazi,1.0,direct
+Awah,Jodhpur,1.0,direct
+Mauritania,Polisaro,1.0,direct
+Mauritania,Polisario Rebels,1.0,direct
+Costa Rican Republicans,Costa Rican Conservatives,1.0,direct
+Costa Rican Conservatives,Costa Rican Leftists,1.0,direct
+Costa Rican Conservatives,Costa Rican Christian Socialists,1.0,direct
+Mandlakazi Zulus,Usuthu Zulus,1.0,direct
+Portuguese Liberals,Miguelites,1.0,direct
+President De Rosas,Governor Of Corientes,1.0,direct
+Guatemalan Government,Guatemalan Rebels,1.0,direct
+Mudhoji,Sabaji Sindhi,1.0,direct
+Uruguayan Colorados,Uruguayan Blancos,1.0,direct
+Cambodian Royalists,Khmer Rouge,1.0,direct
+Khmer Rouge,Cambodian Rebels,1.0,direct
+Blackfoot Indians,American Fur Traders,1.0,direct
+Queen Maria De Gloria,Don Miguel,1.0,direct
+Republicans,Nationalists,1.0,direct
+Regent Karim Khan Zand,Fath Ali Afshar,1.0,direct
+Iranian Nationalists,Iranian Monarchists,1.0,direct
+Tay Son,Nguyen,1.0,direct
+Tay Son,Prince Nguyen Anh,1.0,direct
+Prince Ishwarisingh Of Jaipur,Prince Mad-     Horsingh Of Jaipur,1.0,direct
+Latvia,German Volunteers,1.0,direct
+Esta-Nislao Lo _Pez Of Santa Fe,Francisco Ramirez Of Entre Rios,1.0,direct
+Napoloenic Loyalists,Vendeen Monarchists,1.0,direct
+Abul Dahab,Ali Bey,1.0,direct
+Ali Bey,Khalil Bey,1.0,direct
+Ali Bey,Hussein Bey Kashkash,1.0,direct
+Congressists,Presidentialists,1.0,direct
+Costa Rican Rebels,Costa Rica,1.0,direct
+Costa Rica,Secessionist League Of Cartago,1.0,direct
+Costa Rica,Alajuela And Heredia,1.0,direct
+Rafael Lopez Gutierrez,General Vincente Tosta,1.0,direct
+Greek Irregulars,Corsican Irregulars,1.0,direct
+Dominican Leftists,Dominican Conservatives,1.0,direct
+Kingdom Of The Two Sicilies,Italian Nationalist Rebels,1.0,direct
+Ali Murad,Sadiq Khan,1.0,direct
+Congo,Congolese Leftists,1.0,direct
+Congolese Leftists,International Mercenaries,1.0,direct
+Prussian Rebels,Westphalia,1.0,direct
+Cape Colony,Mantatees,1.0,direct
+Qing China,Khanate Of Kashgari,1.0,direct
+Qing China,Khanate Of Kashgar,1.0,direct
+Qing China,Republican Rebels,1.0,direct
+Juan Galo Lavalle,President Juan Manuel De Rosas,1.0,direct

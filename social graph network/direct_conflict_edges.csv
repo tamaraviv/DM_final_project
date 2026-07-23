@@ -1,0 +1,369 @@
+Source,Target,Weight,Type
+United States,Germany,72,direct
+United States,France,16,direct
+United States,Japan,107,direct
+United States,Mexico,61,direct
+United States,Spain,34,direct
+United States,United Kingdom,201,direct
+United States,Vietnam,38,direct
+United States,Russia,2,direct
+United States,India,3,direct
+United States,Iraq,12,direct
+United States,Philippines,25,direct
+United States,Ireland,1,direct
+United States,Cuba,2,direct
+United States,China,21,direct
+United States,Pakistan,24,direct
+United States,Italy,6,direct
+United States,North Korea,22,direct
+United States,Canada,7,direct
+United States,Algeria,2,direct
+United States,Honduras,4,direct
+United States,El Salvador,2,direct
+United States,Libya,3,direct
+United States,Afghanistan,8,direct
+United States,South Korea,1,direct
+United States,Laos,3,direct
+United States,Guatemala,1,direct
+United States,Nicaragua,2,direct
+United States,Somalia,1,direct
+United States,Namibia,1,direct
+United States,Argentina,2,direct
+United States,Romania,1,direct
+United States,Costa Rica,1,direct
+United States,Dominican Republic,1,direct
+Germany,Russia,127,direct
+Germany,Australia,14,direct
+Germany,United Kingdom,210,direct
+Germany,France,249,direct
+Germany,Denmark,12,direct
+Germany,Austria,54,direct
+Germany,Belgium,20,direct
+Germany,Romania,9,direct
+Germany,Saudi Arabia,3,direct
+Germany,Serbia,8,direct
+Germany,Croatia,3,direct
+Germany,Slovenia,3,direct
+Germany,Bosnia and Herzegovina,3,direct
+Germany,Montenegro,3,direct
+Germany,North Macedonia,3,direct
+Germany,Kosovo,3,direct
+Germany,Greece,3,direct
+Germany,New Zealand,13,direct
+Germany,Bulgaria,1,direct
+Germany,China,3,direct
+Germany,Canada,20,direct
+Germany,Hungary,27,direct
+Germany,South Africa,9,direct
+Germany,Poland,15,direct
+Germany,Czech Republic,1,direct
+Germany,Slovakia,1,direct
+Germany,Italy,7,direct
+Germany,Estonia,1,direct
+Germany,Sweden,4,direct
+Germany,Portugal,1,direct
+Germany,Namibia,12,direct
+Germany,Brazil,1,direct
+Germany,Finland,3,direct
+Germany,Venezuela,1,direct
+Germany,Norway,6,direct
+Germany,Japan,1,direct
+Germany,Latvia,1,direct
+Germany,Netherlands,1,direct
+Russia,Iran,11,direct
+Russia,France,115,direct
+Russia,Hungary,30,direct
+Russia,Turkey,114,direct
+Russia,China,12,direct
+Russia,Finland,19,direct
+Russia,Sweden,29,direct
+Russia,United Kingdom,19,direct
+Russia,Afghanistan,9,direct
+Russia,Ukraine,6,direct
+Russia,Austria,29,direct
+Russia,Poland,35,direct
+Russia,Uzbekistan,3,direct
+Russia,Ireland,1,direct
+Russia,Japan,22,direct
+Russia,Italy,2,direct
+Russia,Bulgaria,2,direct
+Russia,Switzerland,1,direct
+Russia,Netherlands,2,direct
+Russia,Romania,5,direct
+Russia,Myanmar,1,direct
+Russia,Bosnia and Herzegovina,1,direct
+Russia,Pakistan,1,direct
+Russia,Eritrea,1,direct
+Russia,Estonia,3,direct
+Russia,Egypt,1,direct
+Russia,Greece,1,direct
+Russia,Latvia,1,direct
+Russia,Denmark,1,direct
+Russia,Lithuania,1,direct
+Iran,Iraq,25,direct
+Iran,Turkey,15,direct
+Iran,United Kingdom,5,direct
+Iran,Ireland,1,direct
+Iran,Afghanistan,17,direct
+Iran,India,3,direct
+Iran,Uzbekistan,1,direct
+Iran,Azerbaijan,2,direct
+Iran,Saudi Arabia,1,direct
+Iran,Georgia,1,direct
+Iraq,France,2,direct
+Iraq,United Kingdom,14,direct
+Iraq,Saudi Arabia,3,direct
+Iraq,Egypt,1,direct
+Iraq,Syria,1,direct
+Iraq,Israel,3,direct
+Iraq,Qatar,1,direct
+Iraq,Kuwait,1,direct
+United Kingdom,Ghana,11,direct
+United Kingdom,France,337,direct
+United Kingdom,Sudan,25,direct
+United Kingdom,Egypt,8,direct
+United Kingdom,India,202,direct
+United Kingdom,Italy,37,direct
+United Kingdom,Yemen,1,direct
+United Kingdom,Japan,42,direct
+United Kingdom,Libya,2,direct
+United Kingdom,Afghanistan,42,direct
+United Kingdom,Turkey,64,direct
+United Kingdom,Ireland,35,direct
+United Kingdom,Spain,44,direct
+United Kingdom,Algeria,2,direct
+United Kingdom,South Africa,93,direct
+United Kingdom,Nepal,10,direct
+United Kingdom,Pakistan,11,direct
+United Kingdom,Netherlands,19,direct
+United Kingdom,Denmark,4,direct
+United Kingdom,Ethiopia,2,direct
+United Kingdom,Oman,8,direct
+United Kingdom,China,41,direct
+United Kingdom,Somalia,12,direct
+United Kingdom,Myanmar,20,direct
+United Kingdom,Canada,11,direct
+United Kingdom,Indonesia,4,direct
+United Kingdom,Zimbabwe,4,direct
+United Kingdom,Benin,2,direct
+United Kingdom,Lesotho,3,direct
+United Kingdom,New Zealand,40,direct
+United Kingdom,Brunei,2,direct
+United Kingdom,Portugal,2,direct
+United Kingdom,Bulgaria,7,direct
+United Kingdom,Australia,1,direct
+United Kingdom,Poland,1,direct
+United Kingdom,Argentina,7,direct
+United Kingdom,Sri Lanka,4,direct
+United Kingdom,Austria,5,direct
+United Kingdom,Hungary,5,direct
+United Kingdom,North Korea,1,direct
+United Kingdom,Venezuela,1,direct
+United Kingdom,Greece,1,direct
+United Kingdom,Madagascar,1,direct
+Ghana,Denmark,1,direct
+Chad,Libya,8,direct
+Chad,France,2,direct
+France,Austria,213,direct
+France,Hungary,108,direct
+France,Benin,5,direct
+France,Turkey,22,direct
+France,Israel,1,direct
+France,Mexico,13,direct
+France,Spain,144,direct
+France,Portugal,38,direct
+France,Egypt,11,direct
+France,Algeria,7,direct
+France,India,7,direct
+France,Italy,21,direct
+France,Madagascar,5,direct
+France,Netherlands,10,direct
+France,China,36,direct
+France,Guinea,3,direct
+France,Switzerland,1,direct
+France,Tunisia,2,direct
+France,Morocco,22,direct
+France,Vietnam,26,direct
+France,Myanmar,2,direct
+France,North Korea,1,direct
+France,Haiti,5,direct
+France,Lebanon,5,direct
+France,Sweden,4,direct
+France,Bulgaria,7,direct
+France,Syria,3,direct
+France,Laos,2,direct
+France,Lithuania,1,direct
+France,Saudi Arabia,1,direct
+France,Romania,1,direct
+France,Japan,1,direct
+France,Libya,1,direct
+France,Argentina,1,direct
+Austria,Egypt,2,direct
+Austria,Hungary,15,direct
+Austria,Italy,53,direct
+Austria,Turkey,12,direct
+Austria,Spain,5,direct
+Austria,China,2,direct
+Austria,Serbia,6,direct
+Austria,Denmark,2,direct
+Austria,Mexico,4,direct
+Austria,Myanmar,1,direct
+Austria,Poland,2,direct
+Austria,Belgium,1,direct
+Hungary,Italy,42,direct
+Hungary,Turkey,10,direct
+Hungary,China,1,direct
+Hungary,Serbia,5,direct
+Hungary,Spain,2,direct
+Hungary,Romania,3,direct
+Hungary,Mexico,4,direct
+Hungary,Myanmar,1,direct
+Hungary,Czech Republic,2,direct
+Hungary,Slovakia,2,direct
+Hungary,Poland,1,direct
+Turkey,Australia,15,direct
+Turkey,Egypt,9,direct
+Turkey,Greece,60,direct
+Turkey,Bulgaria,9,direct
+Turkey,Serbia,13,direct
+Turkey,Italy,12,direct
+Turkey,Saudi Arabia,25,direct
+Turkey,New Zealand,12,direct
+Turkey,Armenia,2,direct
+Turkey,Myanmar,9,direct
+Turkey,Romania,3,direct
+Israel,Egypt,18,direct
+Israel,Syria,11,direct
+Israel,Palestine,5,direct
+Israel,Saudi Arabia,7,direct
+Israel,Jordan,5,direct
+Israel,Lebanon,3,direct
+Egypt,Sudan,8,direct
+Egypt,Ethiopia,2,direct
+Egypt,Saudi Arabia,1,direct
+Egypt,Greece,3,direct
+Egypt,Uganda,1,direct
+Sudan,Italy,1,direct
+Sudan,Ethiopia,3,direct
+Australia,Japan,22,direct
+Australia,Italy,3,direct
+Australia,South Africa,2,direct
+Australia,North Korea,1,direct
+Australia,China,1,direct
+Australia,Vietnam,3,direct
+Australia,Afghanistan,1,direct
+Mexico,Spain,23,direct
+Mexico,Costa Rica,1,direct
+Mexico,Belgium,1,direct
+Brazil,Paraguay,30,direct
+Brazil,Argentina,8,direct
+Brazil,Uruguay,4,direct
+Brazil,Portugal,4,direct
+Paraguay,Bolivia,21,direct
+Paraguay,Argentina,18,direct
+Paraguay,Uruguay,7,direct
+Greece,Italy,2,direct
+Greece,Bulgaria,3,direct
+Greece,Albania,1,direct
+Spain,Algeria,4,direct
+Spain,Morocco,11,direct
+Spain,Portugal,4,direct
+Spain,Chile,21,direct
+Spain,Venezuela,39,direct
+Spain,Peru,13,direct
+Spain,Argentina,23,direct
+Spain,Cuba,20,direct
+Spain,Italy,7,direct
+Spain,Colombia,23,direct
+Spain,Philippines,10,direct
+Spain,Georgia,2,direct
+Spain,Vietnam,2,direct
+Spain,Poland,2,direct
+Spain,Ecuador,6,direct
+Spain,El Salvador,1,direct
+Spain,Bolivia,1,direct
+Spain,India,1,direct
+India,Afghanistan,23,direct
+India,Portugal,2,direct
+India,Nepal,2,direct
+India,Pakistan,5,direct
+India,Ireland,1,direct
+Italy,Ethiopia,20,direct
+Italy,Albania,1,direct
+Italy,Libya,1,direct
+Italy,China,2,direct
+Italy,South Africa,1,direct
+Italy,Canada,2,direct
+Italy,Venezuela,1,direct
+Italy,New Zealand,1,direct
+Italy,Saudi Arabia,2,direct
+Italy,Bulgaria,1,direct
+Ethiopia,Eritrea,14,direct
+Ethiopia,Somalia,6,direct
+Yemen,Saudi Arabia,1,direct
+Japan,China,76,direct
+Japan,Netherlands,6,direct
+Japan,New Zealand,3,direct
+Japan,Canada,1,direct
+Japan,Philippines,2,direct
+Bulgaria,Serbia,11,direct
+Bulgaria,Romania,4,direct
+Serbia,Croatia,3,direct
+Serbia,Albania,1,direct
+Serbia,Bosnia and Herzegovina,1,direct
+Afghanistan,Morocco,1,direct
+Afghanistan,Pakistan,1,direct
+China,South Korea,10,direct
+China,Vietnam,4,direct
+China,Myanmar,3,direct
+China,Canada,1,direct
+Sweden,Denmark,1,direct
+Portugal,Oman,1,direct
+Portugal,Uruguay,1,direct
+Saudi Arabia,Kuwait,2,direct
+Algeria,Netherlands,1,direct
+Algeria,Morocco,2,direct
+Netherlands,Belgium,2,direct
+Netherlands,Indonesia,11,direct
+Netherlands,South Africa,2,direct
+Bolivia,Peru,3,direct
+Bolivia,Chile,3,direct
+South Africa,Angola,1,direct
+South Africa,Cuba,1,direct
+South Africa,Zimbabwe,5,direct
+Chile,Peru,16,direct
+Syria,Lebanon,3,direct
+Syria,Palestine,1,direct
+Peru,Colombia,2,direct
+Venezuela,Colombia,1,direct
+Vietnam,South Korea,2,direct
+Vietnam,Laos,5,direct
+Vietnam,Thailand,2,direct
+Vietnam,Cambodia,2,direct
+Guatemala,El Salvador,9,direct
+Guatemala,Honduras,8,direct
+El Salvador,Honduras,11,direct
+El Salvador,Nicaragua,6,direct
+El Salvador,Colombia,1,direct
+Colombia,Ecuador,2,direct
+Colombia,North Korea,1,direct
+Argentina,Uruguay,5,direct
+Argentina,Angola,1,direct
+Cuba,Angola,1,direct
+Cuba,Somalia,2,direct
+Honduras,Nicaragua,7,direct
+Thailand,Myanmar,3,direct
+Thailand,Laos,2,direct
+Dominican Republic,Haiti,4,direct
+Croatia,Bosnia and Herzegovina,7,direct
+Croatia,Slovenia,2,direct
+Croatia,Montenegro,2,direct
+Croatia,North Macedonia,2,direct
+Croatia,Kosovo,2,direct
+Croatia,Canada,1,direct
+Canada,North Korea,1,direct
+Lebanon,Palestine,1,direct
+Poland,Czech Republic,1,direct
+Poland,Slovakia,1,direct
+North Korea,South Korea,18,direct
+Tanzania,Uganda,2,direct
