@@ -3,170 +3,338 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GDP Timeline (1910–1950): Impact of Global Wars and Geopolitical Changes</title>
-    <meta name="description" content="An interactive visualization of GDP per Capita trends between 1910 and 1950, analyzing the economic impacts of WWI, the Great Depression, and WWII across major global powers.">
+    <title>Economic Patterns & Recovery Trends: Yugoslav Wars (1980–2010)</title>
+    <meta name="description" content="A comprehensive Data Mining analysis identifying economic patterns, change points, clusters, and predictive models in countries surrounding the Yugoslav Wars.">
     <!-- Google Fonts: Inter for modern and clean typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- Vanilla CSS Styling -->
     <link rel="stylesheet" href="style.css">
-    <!-- Chart.js CDN -->
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
     <div class="app-container">
         <!-- Header -->
         <header class="app-header">
             <div class="logo-area">
-                <span class="badge">Historical Data Analytics</span>
-                <h1>GDP Timeline (1910–1950)</h1>
-                <p class="subtitle">Impact of Global Wars, Economic Crises, and Geopolitical Changes</p>
+                <span class="badge">Data Mining Project</span>
+                <h1>Yugoslav Wars (1991–2001) Economic Analysis</h1>
+                <p class="subtitle">Identifying Economic Patterns and Recovery Trends in Neighboring & Control Countries (1980–2010)</p>
             </div>
             
-            <div class="controls-area">
-                <div class="tab-container" role="tablist">
-                    <button id="btn-raw" class="tab-btn active" role="tab" aria-selected="true" aria-controls="chart-container">
-                        <span class="icon">📊</span> Academic Integrity (Raw Data)
-                    </button>
-                    <button id="btn-interpolated" class="tab-btn" role="tab" aria-selected="false" aria-controls="chart-container">
-                        <span class="icon">📈</span> Smooth Trends (Interpolated)
-                    </button>
+            <div class="header-summary card">
+                <div class="summary-metric">
+                    <span class="metric-val" id="model-r2">81.3%</span>
+                    <span class="metric-label">XGBoost R² Score</span>
+                </div>
+                <div class="summary-metric">
+                    <span class="metric-val" id="most-affected">Bulgaria</span>
+                    <span class="metric-label">Most Affected Country</span>
+                </div>
+                <div class="summary-metric">
+                    <span class="metric-val">11</span>
+                    <span class="metric-label">Countries Analyzed</span>
                 </div>
             </div>
         </header>
 
+        <!-- Navigation Tabs -->
+        <div class="nav-tabs-container">
+            <div class="tab-container" role="tablist">
+                <button class="tab-btn active" onclick="switchTab('overview')">📋 Executive Summary</button>
+                <button class="tab-btn" onclick="switchTab('rq1')">📈 RQ1: Structural Changes</button>
+                <button class="tab-btn" onclick="switchTab('rq2')">🧬 RQ2: Country Clustering</button>
+                <button class="tab-btn" onclick="switchTab('rq3')">🔮 RQ3: GDP Predictors</button>
+                <button class="tab-btn" onclick="switchTab('rq4')">🛡️ RQ4: Impact & Recovery</button>
+            </div>
+        </div>
+
         <!-- Main Content Area -->
         <main class="app-content">
-            <!-- Left Panel: Chart & Controls -->
-            <section class="chart-section card">
-                <div class="card-header">
-                    <div class="card-title-group">
-                        <h2 id="chart-title">GDP Timeline (1910–1950): Raw Data with Historical Gaps</h2>
-                        <p id="chart-subtitle" class="card-subtitle">Showing raw GDP per capita (GDPPC) values exactly as recorded in the Maddison Project Database. Missing periods are plotted as gaps (breaks in the lines) to maintain historical accuracy.</p>
-                    </div>
-                    <div class="legend-hint">
-                        <span>💡 Tip: Click country names in the legend to toggle lines</span>
-                    </div>
-                </div>
-                
-                <div class="chart-wrapper" id="chart-container">
-                    <canvas id="gdpChart"></canvas>
-                </div>
+            <!-- TAB: OVERVIEW -->
+            <section id="tab-overview" class="tab-content active">
+                <div class="grid-2col">
+                    <div class="card intro-card">
+                        <h2>📊 Project Objectives & Methodology</h2>
+                        <p>This project conducts a comprehensive <strong>Data Mining & Machine Learning</strong> analysis to identify economic shifts, similarities, and predictive relationships in the countries surrounding the Yugoslav Wars (1991–2001) from <strong>1980 to 2010</strong>. The study strictly avoids causal claims, focusing instead on identifying statistical patterns, transitions, and recovery speeds.</p>
+                        
+                        <h3>👥 Subject Country Groups:</h3>
+                        <ul>
+                            <li><strong>Group 1 — Neighbors (Directly Surrounding):</strong> Hungary, Bulgaria, Romania, Austria, Greece, Italy, Slovenia.</li>
+                            <li><strong>Group 2 — Control Group (European Comparable Background):</strong> Czech Republic, Poland, Slovakia, Germany.</li>
+                        </ul>
 
-                <div class="chart-footer">
-                    <div class="indicator-legend">
-                        <span class="indicator-item wwi-indicator"><span class="color-box"></span> World War I (1914–1918)</span>
-                        <span class="indicator-item gd-indicator"><span class="color-box"></span> Great Depression (1929)</span>
-                        <span class="indicator-item wwii-indicator"><span class="color-box"></span> World War II (1939–1945)</span>
+                        <h3>📅 Timeline Periods Evaluated:</h3>
+                        <ol>
+                            <li><strong>Pre-war period (1980–1990):</strong> Establish baseline economic trajectories.</li>
+                            <li><strong>War period (1991–2001):</strong> Track disruption, hyperinflation, and contraction.</li>
+                            <li><strong>Post-war recovery (2002–2010):</strong> Observe stabilization and integration into European networks.</li>
+                        </ol>
+                    </div>
+
+                    <div class="card summary-card">
+                        <h2>💡 Executive Insights</h2>
+                        <div class="insight-list">
+                            <div class="insight-item">
+                                <span class="insight-num">1</span>
+                                <div class="insight-text">
+                                    <strong>Structural Change Points:</strong> Major change points occur in <strong>1989–1991</strong> (dissolution/transition) and <strong>2004</strong> (EU accession). Neighboring countries suffered high variance and lower median growth compared to control countries during the war.
+                                </div>
+                            </div>
+                            <div class="insight-item">
+                                <span class="insight-num">2</span>
+                                <div class="insight-text">
+                                    <strong>Macroeconomic Profiles:</strong> Clustering separates the countries into 3 robust groups: Advanced economies (Austria, Germany, Italy), transition/disrupted neighbors (Bulgaria, Hungary, Romania), and resilient catch-up developers (Poland, Czechia, Slovakia, Slovenia).
+                                </div>
+                            </div>
+                            <div class="insight-item">
+                                <span class="insight-num">3</span>
+                                <div class="insight-text">
+                                    <strong>Strongest Predictors:</strong> Random Forest and XGBoost regressions identify <strong>Inflation</strong>, <strong>FDI</strong>, and <strong>Trade</strong> as the primary drivers of annual GDP changes, yielding an R² score of <strong>81.3%</strong>.
+                                </div>
+                            </div>
+                            <div class="insight-item">
+                                <span class="insight-num">4</span>
+                                <div class="insight-text">
+                                    <strong>Impact Ranking:</strong> <strong>Bulgaria</strong> experienced the most severe negative economic impact score (0.8445), while <strong>Slovenia, Slovakia, Czech Republic, and Poland</strong> showed the fastest, most stable post-war recovery trajectories.
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </section>
 
-            <!-- Right Panel: Key Historical Insights -->
-            <section class="insights-section">
-                <!-- Data Mapping Details -->
-                <div class="card mapping-card">
-                    <h3>📋 Data Coverage Details</h3>
-                    <div class="mapping-list">
-                        <div class="mapping-item">
-                            <span class="country-bullet" style="background-color: #38bdf8;"></span>
-                            <span class="country-name">United States</span>
-                            <span class="status-tag complete">Complete (41/41)</span>
+            <!-- TAB: RQ1 -->
+            <section id="tab-rq1" class="tab-content">
+                <div class="section-desc card">
+                    <h2>Can we identify changes in economic patterns during the Yugoslav Wars period?</h2>
+                    <p><strong>Finding:</strong> Yes. Change point detection using the PELT algorithm identifies clear structural changes around 1989–1991 (coinciding with the start of the conflict and dissolution of socialist republics) and 2004 (EU expansion). Boxplots demonstrate that neighboring countries suffered far greater volatility and contraction during the conflict period than control countries.</p>
+                </div>
+                
+                <div class="visualization-grid">
+                    <div class="card plot-card">
+                        <h3>Visualization 1: GDP Growth Time Series (1980–2010)</h3>
+                        <img src="v1_gdp_growth_timeseries.png" alt="GDP Growth Time Series" class="plot-image">
+                        <div class="plot-caption">
+                            <strong>Interpretation:</strong> Displays the annual GDP growth trajectories. The vertical markers representing key conflict periods (1991, 1995, 2001) segment the data into distinct epochs, illustrating the disruption in the 1990s.
                         </div>
-                        <div class="mapping-item">
-                            <span class="country-bullet" style="background-color: #f43f5e;"></span>
-                            <span class="country-name">United Kingdom</span>
-                            <span class="status-tag complete">Complete (41/41)</span>
+                    </div>
+                    
+                    <div class="card plot-card">
+                        <h3>Visualization 2: Change Point Detection (PELT Algorithm)</h3>
+                        <img src="v2_change_point_detection.png" alt="Change Point Detection per Country" class="plot-image">
+                        <div class="plot-caption">
+                            <strong>Interpretation:</strong> 4x3 small multiples showing individual country trends. Dotted gold lines represent automatically detected structural break years, highlighting common inflection years around the war period.
                         </div>
-                        <div class="mapping-item">
-                            <span class="country-bullet" style="background-color: #fb923c;"></span>
-                            <span class="country-name">Germany</span>
-                            <span class="status-tag complete">Complete (41/41)</span>
+                    </div>
+
+                    <div class="card plot-card full-width">
+                        <h3>Visualization 3: Distribution Boxplots (Before vs. During vs. After)</h3>
+                        <img src="v3_gdp_growth_periods_boxplots.png" alt="GDP Growth Period Comparison Boxplots" class="plot-image">
+                        <div class="plot-caption">
+                            <strong>Interpretation:</strong> Highlights how the variance of GDP growth for neighboring countries expanded dramatically during the war (1991-2001) with lower medians, whereas control countries remained relatively stable.
                         </div>
-                        <div class="mapping-item">
-                            <span class="country-bullet" style="background-color: #34d399;"></span>
-                            <span class="country-name">Russia (Russian Fed.)</span>
-                            <span class="status-tag complete">Complete (41/41)</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB: RQ2 -->
+            <section id="tab-rq2" class="tab-content">
+                <div class="section-desc card">
+                    <h2>Do neighboring and control countries form groups with similar economic patterns?</h2>
+                    <p><strong>Finding:</strong> Yes. K-Means and Hierarchical clustering separate countries into three logical clusters: Advanced Western/Mediterranean economies (Cluster 1), Transition Economies with severe war-period disruption (Cluster 2), and Resilient Catch-up Transition Economies (Cluster 3).</p>
+                </div>
+
+                <div class="visualization-grid">
+                    <div class="card plot-card">
+                        <h3>Visualization 4: PCA + K-Means Clustering (K=3)</h3>
+                        <img src="v4_clustering_pca_kmeans.png" alt="PCA and Kmeans clustering" class="plot-image">
+                        <div class="plot-caption">
+                            <strong>Interpretation:</strong> Feature dimensions reduced to 2D using PCA. Displays cluster groupings clearly separating advanced Western economies (Austria, Germany, Italy) from highly impacted Eastern European transition economies.
                         </div>
-                        <div class="mapping-item">
-                            <span class="country-bullet" style="background-color: #c084fc;"></span>
-                            <span class="country-name">France</span>
-                            <span class="status-tag complete">Complete (41/41)</span>
+                    </div>
+
+                    <div class="card plot-card">
+                        <h3>Visualization 5: Hierarchical Dendrogram (Ward's Linkage)</h3>
+                        <img src="v5_clustering_dendrogram.png" alt="Hierarchical Clustering Dendrogram" class="plot-image">
+                        <div class="plot-caption">
+                            <strong>Interpretation:</strong> Dendrogram visualizing similarity paths. Note how Austria and Germany merge early, while highly impacted transition countries like Romania and Bulgaria form a separate branch.
                         </div>
-                        <div class="mapping-item">
-                            <span class="country-bullet" style="background-color: #f87171;"></span>
-                            <span class="country-name">Japan</span>
-                            <span class="status-tag complete">Complete (41/41)</span>
+                    </div>
+
+                    <div class="card plot-card full-width">
+                        <h3>Visualization 6: Country Feature Heatmap</h3>
+                        <img src="v6_country_feature_heatmap.png" alt="Country Feature Heatmap" class="plot-image">
+                        <div class="plot-caption">
+                            <strong>Interpretation:</strong> Min-max normalized profile mapping. Shows that Cluster 1 excels in FDI and Trade, Cluster 3 has high GDP growth rates and recovery capacity, and Cluster 2 is characterized by high historical inflation and low FDI.
                         </div>
-                        <div class="mapping-item">
-                            <span class="country-bullet" style="background-color: #fbbf24;"></span>
-                            <span class="country-name">Poland</span>
-                            <span class="status-tag sparse">Gaps WWI & WWII (16/41)</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB: RQ3 -->
+            <section id="tab-rq3" class="tab-content">
+                <div class="section-desc card">
+                    <h2>Which economic and demographic variables are the strongest predictors of GDP changes?</h2>
+                    <p><strong>Finding:</strong> Regression models demonstrate that <strong>Inflation</strong> is the strongest predictor of GDP growth, reflecting the hyperinflation and macroeconomic instability of the conflict years. Advanced models (Random Forest and XGBoost) perform extremely well, capturing non-linear relationships and achieving test R² scores of <strong>79.2%</strong> and <strong>81.3%</strong>, respectively.</p>
+                </div>
+
+                <div class="visualization-grid">
+                    <div class="card plot-card">
+                        <h3>Visualization 7: Actual vs. Predicted GDP Growth</h3>
+                        <img src="v7_regression_actual_vs_predicted.png" alt="Actual vs Predicted GDP Growth" class="plot-image">
+                        <div class="plot-caption">
+                            <strong>Interpretation:</strong> Test set predictions vs actual values. Points lying close to the red y=x line indicate high predictive accuracy, demonstrating the strength of the Random Forest model.
                         </div>
-                        <div class="mapping-item">
-                            <span class="country-bullet" style="background-color: #22d3ee;"></span>
-                            <span class="country-name">Turkey (Ottoman Emp.)</span>
-                            <span class="status-tag sparse">Gaps WWI & Indep. (30/41)</span>
+                    </div>
+
+                    <div class="card plot-card">
+                        <h3>Visualization 8: Feature Importance (Random Forest)</h3>
+                        <img src="v8_regression_feature_importance.png" alt="Feature Importance" class="plot-image">
+                        <div class="plot-caption">
+                            <strong>Interpretation:</strong> Ranks features by their predictive contribution. <strong>Inflation</strong>, <strong>FDI</strong>, and <strong>Trade</strong> emerge as the top predictors, indicating that market openness and currency stability are primary indicators of growth.
                         </div>
-                        <div class="mapping-item">
-                            <span class="country-bullet" style="background-color: #f472b6;"></span>
-                            <span class="country-name">China</span>
-                            <span class="status-tag sparse">Very Sparse (13/41)</span>
+                    </div>
+
+                    <div class="card full-width">
+                        <h3>📊 Regression Model Evaluation Metrics</h3>
+                        <table class="metrics-table">
+                            <thead>
+                                <tr>
+                                    <th>Model Name</th>
+                                    <th>Root Mean Squared Error (RMSE)</th>
+                                    <th>Mean Absolute Error (MAE)</th>
+                                    <th>R² Score (Variance Explained)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Linear Regression (Baseline)</strong></td>
+                                    <td>5.43%</td>
+                                    <td>4.30%</td>
+                                    <td>8.3%</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Random Forest Regression</strong></td>
+                                    <td>2.59%</td>
+                                    <td>1.83%</td>
+                                    <td>79.2%</td>
+                                </tr>
+                                <tr class="highlight-row">
+                                    <td><strong>XGBoost Regression</strong></td>
+                                    <td><strong>2.46%</strong></td>
+                                    <td><strong>1.74%</strong></td>
+                                    <td><strong>81.3%</strong></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB: RQ4 -->
+            <section id="tab-rq4" class="tab-content">
+                <div class="section-desc card">
+                    <h2>Which countries were affected the most and which recovered the fastest?</h2>
+                    <p><strong>Finding:</strong> <strong>Bulgaria</strong> experienced the most severe negative economic impact score (0.8445) due to major inflation and GDP decline during the war period. The fastest recovery trajectories post-2001 were observed in <strong>Slovenia, Slovakia, Czech Republic, and Poland</strong>, returning quickly to a stable 4% to 6% growth rate.</p>
+                </div>
+
+                <div class="grid-2col">
+                    <div class="card plot-card">
+                        <h3>Visualization 9: Economic Impact Score Ranking</h3>
+                        <img src="v9_impact_ranking.png" alt="Impact Ranking" class="plot-image">
+                        <div class="plot-caption">
+                            <strong>Interpretation:</strong> Higher scores represent worse negative economic impacts during the conflict period (1991–2001). Group 1 Neighbors are colored red, while Group 2 Controls are colored blue.
+                        </div>
+                    </div>
+
+                    <div class="card plot-card">
+                        <h3>Visualization 10: Post-War Recovery Trajectories</h3>
+                        <img src="v10_recovery_comparison.png" alt="Recovery Comparison" class="plot-image">
+                        <div class="plot-caption">
+                            <strong>Interpretation:</strong> Trajectories from 2002 to 2010 (years after the end of major conflicts). Slovenia, Slovakia, Czechia, and Poland demonstrate rapid stabilization and catch-up growth.
                         </div>
                     </div>
                 </div>
 
-                <!-- Timeline Milestones -->
-                <div class="card insights-card">
-                    <h3>💡 Historical Economic Insights</h3>
-                    <div class="insight-stories">
-                        <div class="story-item">
-                            <span class="story-badge wwi">WWI</span>
-                            <div class="story-body">
-                                <h4>War Shock and Civil Collapse (1914–1921)</h4>
-                                <p>European economies suffered severe drops in GDPPC during WWI. Russia's GDP per capita crashed by over 70% during the Revolution and Civil War (nadir in 1921) before recovering. France saw a steep drop but recovered quickly post-war.</p>
-                            </div>
-                        </div>
-
-                        <div class="story-item">
-                            <span class="story-badge gd">1929</span>
-                            <div class="story-body">
-                                <h4>The Great Depression (1929–1933)</h4>
-                                <p>The United States experienced a catastrophic 30%+ drop in GDPPC, hitting bottom in 1933. Germany's economy crashed, fueling political instability. Meanwhile, the UK and France experienced stagnation, while the USSR (Russia) grew steadily under state-directed industrialization, insulated from Western financial markets.</p>
-                            </div>
-                        </div>
-
-                        <div class="story-item">
-                            <span class="story-badge wwii">WWII</span>
-                            <div class="story-body">
-                                <h4>The Divergent World War II (1939–1945)</h4>
-                                <p>The US experienced a massive war-production boom, doubling its GDPPC by 1944. Conversely, the Axis powers faced annihilation: Germany and Japan collapsed economically by 1945, with their GDPPC dropping by 60% and 50% respectively. France also saw severe output drops under occupation.</p>
-                            </div>
-                        </div>
-
-                        <div class="story-item">
-                            <span class="story-badge post">Post</span>
-                            <div class="story-body">
-                                <h4>Post-War Reshaping (1945–1950)</h4>
-                                <p>The US cemented its status as the global economic superpower. Western Europe (UK, France, Germany) embarked on recovery (initially assisted by the Marshall Plan in 1948). Japan began rebuilding from a severely reduced base, setting the stage for its later economic miracle.</p>
-                            </div>
-                        </div>
-                    </div>
+                <div class="card full-width">
+                    <h3>🏆 Country Impact Rankings & Metrics</h3>
+                    <table class="metrics-table" id="impact-table-body">
+                        <thead>
+                            <tr>
+                                <th>Rank</th>
+                                <th>Country</th>
+                                <th>Group</th>
+                                <th>Economic Impact Score</th>
+                                <th>Avg. GDP Growth Drop (Pre vs. War)</th>
+                                <th>Avg. Unemployment Rate (War)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Populated dynamically via JS -->
+                        </tbody>
+                    </table>
                 </div>
             </section>
         </main>
 
-        <!-- Footer Info -->
+        <!-- Footer -->
         <footer class="app-footer-bar">
-            <p>Data Source: <strong>Maddison Project Database 2023 (MPD2023)</strong>. Values are raw GDPPC (GDP per capita in 2011 U.S. dollars, multiple benchmark GK method). Timeline covers 1910 to 1950.</p>
-            <p class="copyright">GDP Timeline Visualization Dashboard &copy; 2026. Made with Vanilla HTML/CSS/JS and Chart.js.</p>
+            <p>Data Source: <strong>World Bank World Development Indicators (WDI)</strong>. Time period: 1980–2010. Imputation: Time-series linear interpolation & boundaries fill.</p>
+            <p class="copyright">Yugoslav Wars Economic Impact Dashboard &copy; 2026. Made with Vanilla HTML/CSS/JS and Matplotlib styled visuals.</p>
         </footer>
     </div>
 
-    <!-- Script loading the data and dashboard logic -->
-    <script src="gdp_data.js"></script>
-    <script src="app.js"></script>
-</body>
+    <!-- Script loading the dynamic data and dashboard tabs -->
+    <script src="analysis_results.js"></script>
+    <script>
+        // Switch between tabs
+        function switchTab(tabId) {
+            // Remove active classes
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+            
+            // Add active class to selected tab button
+            const activeBtn = Array.from(document.querySelectorAll('.tab-btn')).find(btn => btn.textContent.toLowerCase().includes(tabId));
+            if (activeBtn) activeBtn.classList.add('active');
+            
+            // Add active class to content section
+            document.getElementById('tab-' + tabId).classList.add('active');
+        }
 
+        // Dynamically populate dashboard metrics and tables from analysis_results.js
+        window.addEventListener('DOMContentLoaded', () => {
+            const results = window.analysisResults;
+            if (!results) return;
+
+            // Update stats
+            if (results.regression && results.regression.xgboost) {
+                const r2Val = (results.regression.xgboost.R2 * 100).toFixed(1) + '%';
+                document.getElementById('model-r2').textContent = r2Val;
+            }
+            if (results.impact_ranking && results.impact_ranking.length > 0) {
+                document.getElementById('most-affected').textContent = results.impact_ranking[0].country;
+            }
+
+            // Populate table in RQ4
+            const tableBody = document.querySelector('#impact-table-body tbody');
+            if (tableBody && results.impact_ranking) {
+                tableBody.innerHTML = '';
+                results.impact_ranking.forEach(row => {
+                    const tr = document.createElement('tr');
+                    if (row.rank === 1) tr.classList.add('highlight-row');
+                    
+                    tr.innerHTML = `
+                        <td><strong>${row.rank}</strong></td>
+                        <td>${row.country}</td>
+                        <td><span class="status-tag ${row.group.toLowerCase()}">${row.group}</span></td>
+                        <td><strong>${row.impact_score.toFixed(4)}</strong></td>
+                        <td>${row.gdp_decline.toFixed(2)}%</td>
+                        <td>${row.unemployment_war.toFixed(2)}%</td>
+                    `;
+                    tableBody.appendChild(tr);
+                });
+            }
+        });
+    </script>
+</body>
 </html>
