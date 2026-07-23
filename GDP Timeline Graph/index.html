@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GDP Timeline (1910–1950): Impact of Global Wars and Geopolitical Changes</title>
+    <meta name="description" content="An interactive visualization of GDP per Capita trends between 1910 and 1950, analyzing the economic impacts of WWI, the Great Depression, and WWII across major global powers.">
+    <!-- Google Fonts: Inter for modern and clean typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Vanilla CSS Styling -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="logo-area">
+                <span class="badge">Historical Data Analytics</span>
+                <h1>GDP Timeline (1910–1950)</h1>
+                <p class="subtitle">Impact of Global Wars, Economic Crises, and Geopolitical Changes</p>
+            </div>
+            
+            <div class="controls-area">
+                <div class="tab-container" role="tablist">
+                    <button id="btn-raw" class="tab-btn active" role="tab" aria-selected="true" aria-controls="chart-container">
+                        <span class="icon">📊</span> Academic Integrity (Raw Data)
+                    </button>
+                    <button id="btn-interpolated" class="tab-btn" role="tab" aria-selected="false" aria-controls="chart-container">
+                        <span class="icon">📈</span> Smooth Trends (Interpolated)
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content Area -->
+        <main class="app-content">
+            <!-- Left Panel: Chart & Controls -->
+            <section class="chart-section card">
+                <div class="card-header">
+                    <div class="card-title-group">
+                        <h2 id="chart-title">GDP Timeline (1910–1950): Raw Data with Historical Gaps</h2>
+                        <p id="chart-subtitle" class="card-subtitle">Showing raw GDP per capita (GDPPC) values exactly as recorded in the Maddison Project Database. Missing periods are plotted as gaps (breaks in the lines) to maintain historical accuracy.</p>
+                    </div>
+                    <div class="legend-hint">
+                        <span>💡 Tip: Click country names in the legend to toggle lines</span>
+                    </div>
+                </div>
+                
+                <div class="chart-wrapper" id="chart-container">
+                    <canvas id="gdpChart"></canvas>
+                </div>
+
+                <div class="chart-footer">
+                    <div class="indicator-legend">
+                        <span class="indicator-item wwi-indicator"><span class="color-box"></span> World War I (1914–1918)</span>
+                        <span class="indicator-item gd-indicator"><span class="color-box"></span> Great Depression (1929)</span>
+                        <span class="indicator-item wwii-indicator"><span class="color-box"></span> World War II (1939–1945)</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Right Panel: Key Historical Insights -->
+            <section class="insights-section">
+                <!-- Data Mapping Details -->
+                <div class="card mapping-card">
+                    <h3>📋 Data Coverage Details</h3>
+                    <div class="mapping-list">
+                        <div class="mapping-item">
+                            <span class="country-bullet" style="background-color: #38bdf8;"></span>
+                            <span class="country-name">United States</span>
+                            <span class="status-tag complete">Complete (41/41)</span>
+                        </div>
+                        <div class="mapping-item">
+                            <span class="country-bullet" style="background-color: #f43f5e;"></span>
+                            <span class="country-name">United Kingdom</span>
+                            <span class="status-tag complete">Complete (41/41)</span>
+                        </div>
+                        <div class="mapping-item">
+                            <span class="country-bullet" style="background-color: #fb923c;"></span>
+                            <span class="country-name">Germany</span>
+                            <span class="status-tag complete">Complete (41/41)</span>
+                        </div>
+                        <div class="mapping-item">
+                            <span class="country-bullet" style="background-color: #34d399;"></span>
+                            <span class="country-name">Russia (Russian Fed.)</span>
+                            <span class="status-tag complete">Complete (41/41)</span>
+                        </div>
+                        <div class="mapping-item">
+                            <span class="country-bullet" style="background-color: #c084fc;"></span>
+                            <span class="country-name">France</span>
+                            <span class="status-tag complete">Complete (41/41)</span>
+                        </div>
+                        <div class="mapping-item">
+                            <span class="country-bullet" style="background-color: #f87171;"></span>
+                            <span class="country-name">Japan</span>
+                            <span class="status-tag complete">Complete (41/41)</span>
+                        </div>
+                        <div class="mapping-item">
+                            <span class="country-bullet" style="background-color: #fbbf24;"></span>
+                            <span class="country-name">Poland</span>
+                            <span class="status-tag sparse">Gaps WWI & WWII (16/41)</span>
+                        </div>
+                        <div class="mapping-item">
+                            <span class="country-bullet" style="background-color: #22d3ee;"></span>
+                            <span class="country-name">Turkey (Ottoman Emp.)</span>
+                            <span class="status-tag sparse">Gaps WWI & Indep. (30/41)</span>
+                        </div>
+                        <div class="mapping-item">
+                            <span class="country-bullet" style="background-color: #f472b6;"></span>
+                            <span class="country-name">China</span>
+                            <span class="status-tag sparse">Very Sparse (13/41)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline Milestones -->
+                <div class="card insights-card">
+                    <h3>💡 Historical Economic Insights</h3>
+                    <div class="insight-stories">
+                        <div class="story-item">
+                            <span class="story-badge wwi">WWI</span>
+                            <div class="story-body">
+                                <h4>War Shock and Civil Collapse (1914–1921)</h4>
+                                <p>European economies suffered severe drops in GDPPC during WWI. Russia's GDP per capita crashed by over 70% during the Revolution and Civil War (nadir in 1921) before recovering. France saw a steep drop but recovered quickly post-war.</p>
+                            </div>
+                        </div>
+
+                        <div class="story-item">
+                            <span class="story-badge gd">1929</span>
+                            <div class="story-body">
+                                <h4>The Great Depression (1929–1933)</h4>
+                                <p>The United States experienced a catastrophic 30%+ drop in GDPPC, hitting bottom in 1933. Germany's economy crashed, fueling political instability. Meanwhile, the UK and France experienced stagnation, while the USSR (Russia) grew steadily under state-directed industrialization, insulated from Western financial markets.</p>
+                            </div>
+                        </div>
+
+                        <div class="story-item">
+                            <span class="story-badge wwii">WWII</span>
+                            <div class="story-body">
+                                <h4>The Divergent World War II (1939–1945)</h4>
+                                <p>The US experienced a massive war-production boom, doubling its GDPPC by 1944. Conversely, the Axis powers faced annihilation: Germany and Japan collapsed economically by 1945, with their GDPPC dropping by 60% and 50% respectively. France also saw severe output drops under occupation.</p>
+                            </div>
+                        </div>
+
+                        <div class="story-item">
+                            <span class="story-badge post">Post</span>
+                            <div class="story-body">
+                                <h4>Post-War Reshaping (1945–1950)</h4>
+                                <p>The US cemented its status as the global economic superpower. Western Europe (UK, France, Germany) embarked on recovery (initially assisted by the Marshall Plan in 1948). Japan began rebuilding from a severely reduced base, setting the stage for its later economic miracle.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer Info -->
+        <footer class="app-footer-bar">
+            <p>Data Source: <strong>Maddison Project Database 2023 (MPD2023)</strong>. Values are raw GDPPC (GDP per capita in 2011 U.S. dollars, multiple benchmark GK method). Timeline covers 1910 to 1950.</p>
+            <p class="copyright">GDP Timeline Visualization Dashboard &copy; 2026. Made with Vanilla HTML/CSS/JS and Chart.js.</p>
+        </footer>
+    </div>
+
+    <!-- Script loading the data and dashboard logic -->
+    <script src="gdp_data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
