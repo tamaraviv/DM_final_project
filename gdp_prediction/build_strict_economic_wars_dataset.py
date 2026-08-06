@@ -16,7 +16,7 @@ except ImportError:
     pycountry = None
 
 # Step 1: Extract Ground Truth Data from Existing File
-csv_path = r"C:\Users\gitma\Downloads\cleaned_wars_history.csv"
+csv_path = os.path.join(os.path.dirname(__file__), "..", "war-network-analysis", "cleaned_wars_history.csv")
 print(f"--- Step 1: Loading Ground Truth Data from {csv_path} ---")
 raw_df = pd.read_csv(csv_path, encoding='latin1', low_memory=False)
 
@@ -247,22 +247,15 @@ if len(final_df) > 100:
 
 print(f"Final verified Supervised Learning dataset contains {len(final_df)} high-quality modern conflict samples.")
 
-# Export to specified local directory
-folder_name = "ניתוח מאגרי מידע בלימודים"
-local_dir = os.path.join(os.getcwd(), folder_name)
-desktop_dir = os.path.join(r"C:\Users\gitma\Desktop\hw", folder_name)
-
+# Export to local directory
+local_dir = os.path.dirname(__file__)
 os.makedirs(local_dir, exist_ok=True)
-os.makedirs(desktop_dir, exist_ok=True)
 
 file_name = "final_economic_wars_dataset.csv"
 local_csv = os.path.join(local_dir, file_name)
-desktop_csv = os.path.join(desktop_dir, file_name)
 
 final_df.to_csv(local_csv, index=False, encoding='utf-8-sig')
-final_df.to_csv(desktop_csv, index=False, encoding='utf-8-sig')
-
-print(f"File successfully saved to:\n -> {local_csv}\n -> {desktop_csv}")
+print(f"File successfully saved to:\n -> {local_csv}")
 
 print("\n--- First 10 Rows of Final Supervised Learning Dataset ---")
 print(final_df.head(10).to_string(index=False))

@@ -1,66 +1,72 @@
-# Geopolitical Conflict Network Analysis (War Network Analysis)
+# Geopolitical Conflict & War Economic Impact Analysis
 
-This repository contains the Data Mining final project modeling and analyzing direct combat actions between sovereign countries over the last 300 years as a graph network.
-
-* **Live Interactive World Map**: **[https://geopolitical-conflict-map-aviv.netlify.app](https://geopolitical-conflict-map-aviv.netlify.app)**
+This repository contains the Data Mining and Network Analysis project investigating international military conflicts, structural state relations, and their macroeconomic impacts. The project is organized around three primary research problems.
 
 ---
 
-## 📂 Directory Structure
+## 1. Geopolitical Conflict Social Graph
 
-All files are located in the [war-network-analysis](file:///c:/Users/avivt/PycharmProjects/pythonLab1/dataMining/finalProject/war-network-analysis) directory:
-*   **[pipeline.py](file:///c:/Users/avivt/PycharmProjects/pythonLab1/dataMining/finalProject/war-network-analysis/pipeline.py):** Data cleaning, sovereign-state normalization, and primary NetworkX graph construction.
-*   **[main.py](file:///c:/Users/avivt/PycharmProjects/pythonLab1/dataMining/finalProject/war-network-analysis/main.py):** Executes the pipeline and compiles network statistics (centralities, hubs).
-*   **[detect_communities.py](file:///c:/Users/avivt/PycharmProjects/pythonLab1/dataMining/finalProject/war-network-analysis/detect_communities.py):** Detects geopolitical conflict groups using Louvain Modularity partitioning.
-*   **[detect_communities_gn.py](file:///c:/Users/avivt/PycharmProjects/pythonLab1/dataMining/finalProject/war-network-analysis/detect_communities_gn.py):** Identifies divisions using the Girvan-Newman divisive algorithm.
-*   **[generate_world_map.py](file:///c:/Users/avivt/PycharmProjects/pythonLab1/dataMining/finalProject/war-network-analysis/generate_world_map.py):** Compiles node, edge, and community metadata with geographic centroids.
-*   **[index.html](file:///c:/Users/avivt/PycharmProjects/pythonLab1/dataMining/finalProject/war-network-analysis/index.html):** The Leaflet.js interactive world map dashboard containing quick links to the PyVis topology views.
+This component models historical military engagements over the last 300 years as a social graph. Sovereign states are represented as nodes, and direct combat actions are represented as edges (weighted by combat frequency).
 
----
+*   **Interactive Demo Portal**: **[https://geopolitical-conflict-map-aviv.netlify.app](https://geopolitical-conflict-map-aviv.netlify.app)**
 
-## 🕸️ Network Metrics & Centrality
+### Visualizations & Community Detection
+We apply modularity-based community detection algorithms (Louvain Modularity and Girvan-Newman) to isolate conflict blocs and coalitions:
+1.  **Community Topology Graph**: An abstract network view using Vis.js where nodes are clustered and colored by their detected community, highlighting international alliances.
+2.  **Geographic World Map Visualization**: Projects the detected communities onto a Leaflet.js interactive map. Country boundaries are filled with modular community colors, allowing geographic exploration of geopolitical blocs.
 
-*   **Degree Centrality:** Identifies the most connected countries (countries involved in conflicts with the highest number of unique partners).
-*   **Betweenness Centrality:** Identifies "Geopolitical Bridge Nodes"—countries that connect otherwise separate conflict blocs.
-*   **Participation Coefficient ($P_v$):** Measures the distribution of a node's links across different communities to classify nodes as internal bloc nodes or cross-bloc connectors.
+*All dashboard scripts and data are located in the [war-network-analysis](file:///c:/Users/avivt/PycharmProjects/pythonLab1/dataMining/finalProject/war-network-analysis) folder.*
 
 ---
 
-## 👥 Community Detection Algorithms
+## 2. Triangle Detection (Triadic Closure)
 
-*   **Louvain Modularity Partitioning:** A heuristic method that groups countries into communities by maximizing modularity. It shows coalition and regional conflict clusters.
-*   **Girvan-Newman Divisive Partitioning:** A divisive algorithm that iteratively deletes edges with high edge-betweenness centrality, splitting the network into sub-cliques.
+We analyze the conflict graph to evaluate the principles of **Triadic Closure** and **Structural Balance** (e.g., whether the "enemy of my enemy is my friend"). If Country A is in conflict with Country B, and Country B is in conflict with Country C, we evaluate whether A and C tend to fight (closed triangle) or remain without direct conflict (open triangle).
+
+### Findings & Results
+*   **Total Network Scale**: 1,077 nodes (combatant entities) and 1,342 edges.
+*   **Clustering Coefficient (Transitivity)**: **0.029** (2.9% global probability of triadic closure).
+*   **Triad Counts**: Out of 42,358 potential triadic relationships, **1,209 (2.9%)** are closed, while **41,149 (97.1%)** remain open.
+*   **Interpretation**: The extremely low triadic closure rate strongly supports the structural balance hypothesis—states sharing a common adversary rarely engage in direct combat with each other.
+
+*The script and analysis can be run using the [triadic_analist](file:///c:/Users/avivt/PycharmProjects/pythonLab1/dataMining/finalProject/triadic_analist) file.*
 
 ---
 
-## 🚀 How to Run the Project
+## 3. GDP Prediction During Wars
+
+This component employs supervised machine learning to predict the macroeconomic impact of warfare (annualized Post-War GDP Growth) based on pre-war economic momentum, casualties, physical theater of war, and conflict classification (Civil vs. Interstate).
+
+### Findings & Results
+*   **Dataset**: 97 historical conflict episodes with programmatic GDP lineage via the World Bank API.
+*   **Model Accuracy**: A Random Forest Regressor achieves a Root Mean Squared Error (RMSE) of **15.86%**, which represents a **29.54% improvement** in uncertainty reduction over the naive baseline model (22.50%).
+*   **Feature Importance Ranking**:
+    1.  **Pre-War GDP Trend (81.13%)**: Serves as the primary defensive buffer; a nation's pre-conflict economic momentum overwhelmingly predicts post-war economic resilience.
+    2.  **Casualties (9.08%)**: The human scale of conflict acts as the second-highest driver.
+    3.  **Conflict Taxonomy / Geography (9.79% combined)**: Civil vs. Interstate classifications and whether the war was fought on own soil play minor roles.
+
+*All code, datasets, and plots are located in the [gdp_prediction](file:///c:/Users/avivt/PycharmProjects/pythonLab1/dataMining/finalProject/gdp_prediction) folder.*
+
+---
+
+## 🚀 Setup & Execution
 
 ### Prerequisites
 Install the required packages:
 ```bash
-pip install pandas numpy matplotlib networkx pyvis
+pip install pandas numpy networkx pyvis scikit-learn matplotlib seaborn
 ```
 
 ### Running the Analysis
-1.  **Extract and compile geographic coordinates**:
+*   **Social Graph & World Map Compilation**:
     ```bash
     python "war-network-analysis/generate_world_map.py"
     ```
-2.  **Run the main analytics pipeline (centralities, hubs)**:
+*   **Triadic Closure / Triangle Detection**:
     ```bash
-    python "war-network-analysis/main.py"
+    python triadic_analist
     ```
-3.  **Run Louvain community detection**:
+*   **GDP War Impact Regression**:
     ```bash
-    python "war-network-analysis/detect_communities.py"
+    python "gdp_prediction/war_economic_impact_regression.py"
     ```
-4.  **Run Girvan-Newman community detection**:
-    ```bash
-    python "war-network-analysis/detect_communities_gn.py"
-    ```
-
-### Interactive Networks (HTML)
-*   **Interactive Geopolitical World Map**: Open [war-network-analysis/index.html](file:///c:/Users/avivt/PycharmProjects/pythonLab1/dataMining/finalProject/war-network-analysis/index.html) in any browser.
-*   **Raw Conflict Network**: Open [war-network-analysis/interactive_wars_graph.html](file:///c:/Users/avivt/PycharmProjects/pythonLab1/dataMining/finalProject/war-network-analysis/interactive_wars_graph.html) in any browser.
-*   **Louvain Communities**: Open [war-network-analysis/interactive_communities_graph.html](file:///c:/Users/avivt/PycharmProjects/pythonLab1/dataMining/finalProject/war-network-analysis/interactive_communities_graph.html) in any browser.
-*   **Girvan-Newman Communities**: Open [war-network-analysis/interactive_communities_graph_gn.html](file:///c:/Users/avivt/PycharmProjects/pythonLab1/dataMining/finalProject/war-network-analysis/interactive_communities_graph_gn.html) in any browser.

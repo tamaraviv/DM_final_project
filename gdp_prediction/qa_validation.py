@@ -7,11 +7,7 @@ import os
 if sys.stdout and hasattr(sys.stdout, 'buffer'):
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 
-local_dir = os.path.join(os.getcwd(), "ניתוח מאגרי מידע בלימודים")
-desktop_dir = os.path.join(r"C:\Users\gitma\Desktop\hw", "ניתוח מאגרי מידע בלימודים")
-file_path = os.path.join(desktop_dir, "cleaned_economic_wars_dataset.csv")
-if not os.path.exists(file_path):
-    file_path = os.path.join(local_dir, "cleaned_economic_wars_dataset.csv")
+file_path = os.path.join(os.path.dirname(__file__), "cleaned_economic_wars_dataset.csv")
 
 print(f"--- Data QA Health Check on: {file_path} ---")
 df = pd.read_csv(file_path)

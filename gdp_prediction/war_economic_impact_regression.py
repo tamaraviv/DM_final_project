@@ -133,7 +133,7 @@ def main():
     
     # NOTE: Set the path to your dataset below for execution in a GitHub repository structure
     # Expected relative path inside a repo: "./data/cleaned_economic_wars_dataset.csv"
-    dataset_path = r"C:\Users\gitma\Desktop\hw\ניתוח מאגרי מידע בלימודים\cleaned_economic_wars_dataset.csv"
+    dataset_path = os.path.join(os.path.dirname(__file__), "cleaned_economic_wars_dataset.csv")
     
     # 1. Data Preprocessing
     try:

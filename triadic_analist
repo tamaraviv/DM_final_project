@@ -16,7 +16,7 @@ import networkx as nx
 from itertools import combinations
 from collections import Counter
 
-df = pd.read_csv("final_edge_list.csv")
+df = pd.read_csv("war-network-analysis/final_edge_list.csv")
 
 # הסרת לולאות עצמיות (Source == Target), אלו שגיאות ניקוי נתונים ולא קונפליקטים אמיתיים
 df = df[df["Source"] != df["Target"]].copy()
