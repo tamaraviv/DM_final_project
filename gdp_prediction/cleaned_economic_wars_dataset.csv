@@ -1,0 +1,98 @@
+﻿Country,War_Name,Start_Year,End_Year,War_Type,War_on_Own_Soil,Casualties,Pre_War_GDP_Trend,Post_War_Impact,Recovery_Trend
+India,Sino-Indian War,1962,1962,Interstate,True,19500,5.95,15.75,4.69
+Malaysia,Brunei Rebellion,1962,1962,Civil,True,1500,-0.75,15.98,10.06
+United Kingdom,Brunei Rebellion,1962,1962,Interstate,False,1500,6.16,7.8,6.85
+United States,Laotian Civil War,1962,1962,Interstate,False,6000,3.68,6.46,7.34
+Algeria,Western Sahara Wars,1963,1963,Interstate,True,6000,-14.2,7.72,7.51
+United States,Vietnam War,1963,1963,Interstate,True,1500,5.55,7.92,8.11
+Malaysia,Indonesian-Malaysian Confrontation,1964,1964,Interstate,True,6000,9.97,8.44,6.56
+United States,Vietnam War,1964,1971,Interstate,False,106500,5.55,9.01,9.98
+Dominican Republic,Dominican Civil War,1965,1965,Civil,True,6000,16.39,7.98,11.0
+India,2nd Indo-Pakistan War,1965,1965,Interstate,False,50000,12.99,-6.74,1.86
+India,2nd Indo-Pakistani War,1965,1965,Interstate,True,37000,12.99,-6.74,1.86
+India,Indo-Pakistan War,1965,1965,Interstate,True,6000,12.99,-6.74,1.86
+Malaysia,Indonesian-Malaysian Conflict,1965,1965,Interstate,True,1500,12.4,3.89,5.54
+Pakistan,2nd Indo-Pakistan War,1965,1965,Interstate,True,56000,8.16,12.21,11.12
+Pakistan,2nd Indo-Pakistani War,1965,1965,Interstate,True,6000,8.16,12.21,11.12
+United Kingdom,Indonesian-Malaysian Confrontation,1965,1965,Interstate,False,1500,6.7,5.41,5.27
+United States,Vietnam War,1965,1965,Interstate,False,1500,6.78,7.66,7.68
+Egypt,Arab Israeli Six Day War,1967,1967,Interstate,True,6000,8.07,7.91,10.83
+Egypt,Arab-Israeli Six Day War,1967,1967,Interstate,True,56000,8.07,7.91,10.83
+Egypt,Six Day War,1967,1967,Interstate,True,90000,8.07,7.91,10.83
+Israel,Arab Israeli Six Day War,1967,1967,Interstate,True,25000,10.01,15.0,14.72
+Israel,Arab-Israeli Six Day War,1967,1967,Interstate,False,25000,10.01,15.0,14.72
+Israel,Arab-Israeli Six Day War,1967,1967,Interstate,True,6000,10.01,15.0,14.72
+Israel,Arab-Israeli Six Day Wars,1967,1967,Interstate,False,6000,10.01,15.0,14.72
+Israel,Six Day War,1967,1967,Interstate,False,90000,10.01,15.0,14.72
+Nigeria,Biafran War,1967,1969,Interstate,True,22500,7.22,13.76,36.67
+United States,Vietnman War,1967,1967,Interstate,False,25000,8.47,8.79,8.28
+Jordan,Arab-Israeli Border Wars,1968,1968,Interstate,True,6000,2.86,8.03,11.61
+Nigeria,Biafran War,1968,1968,Civil,True,1500,-1.37,58.33,29.41
+India,3rd Indo-Pakistan War,1971,1971,Interstate,False,25000,7.6,12.89,9.08
+India,3rd Indo-Pakistani War,1971,1971,Interstate,True,26500,7.6,12.89,9.08
+India,Bangladesh War of Independence,1971,1971,Interstate,False,6000,7.6,12.89,9.08
+Oman,Dhofar War,1971,1972,Interstate,True,7500,36.71,26.78,65.79
+Pakistan,3rd Indo-Pakistan War,1971,1971,Interstate,True,25000,10.4,-21.96,7.79
+Pakistan,3rd Indo-Pakistani War,1971,1971,Interstate,True,1500,10.4,-21.96,7.79
+United Kingdom,Dhofar War,1971,1972,Interstate,False,7500,5.18,14.02,9.39
+Egypt,Arab-Israeli Yom Kippur War,1973,1973,Interstate,True,146000,12.78,8.71,8.58
+Israel,Arab Israel Yom Kippur War,1973,1973,Interstate,True,25000,14.53,19.14,9.7
+Israel,Arab Israeli Yom Kippur War,1973,1973,Interstate,True,50000,14.53,19.14,9.7
+Israel,Arab-Israeli Yom Kippur War,1973,1973,Interstate,False,115000,14.53,19.14,9.7
+Israel,Arab-Israeli Yom Kippur War,1973,1973,Interstate,True,6000,14.53,19.14,9.7
+Israel,Yom Kippur War,1973,1973,Interstate,True,6000,14.53,19.14,9.7
+Syria,Arab-Israeli Yom Kipur War,1973,1973,Interstate,True,1500,11.49,45.79,24.95
+Syrian Arab Republic,Arab Israel Yom Kippur War,1973,1973,Interstate,False,25000,11.49,45.79,24.95
+Syrian Arab Republic,Lebanon Civil War,1976,1981,Interstate,False,56000,32.49,10.67,-2.56
+Ethiopia,Ogaden War,1977,1978,Interstate,True,50500,6.82,7.96,7.88
+Chad,Chadian Civil War,1978,1978,Civil,True,6000,13.56,-3.49,-5.44
+France,Chadian Civil War,1978,1978,Interstate,False,12000,13.27,17.71,2.75
+Cambodia,Vietnamese-Cambodian War,1979,1979,Interstate,True,90000,1.05,6.18,7.16
+Chad,Chad Civil Wars,1979,1990,Civil,True,19500,9.09,-6.13,-2.17
+Morocco,Western Sahara Wars,1979,1980,Interstate,True,18000,13.92,9.21,-6.89
+Uganda,Tanzanian-Ugandan War,1979,1979,Interstate,True,6000,2.04,-17.18,18.55
+Chad,Chad Civil War,1980,1983,Civil,True,12000,5.75,-9.98,12.51
+Iran,Iraq-Iran War,1980,1988,Interstate,True,167000,10.37,15.91,-9.77
+Chad,Western Sahara Wars,1981,1981,Interstate,True,6000,4.04,-2.54,4.22
+Iraq,Iran-Iraq War,1982,1988,Interstate,True,217000,23.37,5.68,40.29
+Iraq,Iraq Iran War,1982,1982,Interstate,True,6000,23.37,5.68,6.45
+Israel,Lebanon Civil War,1982,1982,Interstate,False,25000,15.3,2.74,8.78
+United Kingdom,Falklands War,1982,1982,Interstate,True,41500,18.37,-5.34,8.43
+France,Chad Civil Wars,1983,1983,Interstate,False,6000,-1.06,-0.45,13.82
+Iraq,Iraq-Iran War,1983,1988,Interstate,True,139000,7.67,9.23,40.29
+Libya,Chad Civil Wars,1983,1983,Civil,True,6000,5.25,-2.12,-5.22
+United States,American Invasion of Grenada,1983,1983,Interstate,False,6000,8.42,9.28,7.6
+Chad,Libyan-Chad War,1986,1987,Interstate,True,12000,7.53,18.19,10.72
+Chad,Chad-Libyan War,1987,1987,Interstate,True,1500,8.73,12.07,10.72
+Chad,Libyan Chad War,1987,1987,Interstate,True,6000,8.73,12.07,10.72
+Libya,Libyan-Chad War,1987,1987,Interstate,True,1500,-9.19,-2.73,5.21
+Ethiopia,Ethiopian Civil War,1989,1989,Civil,True,6000,4.8,8.34,-8.56
+United States,American Invasion of Panama,1989,1989,Interstate,False,25000,6.47,4.48,5.26
+Ethiopia,Civil War,1990,1990,Civil,True,6000,5.24,-5.74,-7.65
+Kuwait,1st Gulf War,1990,1991,Interstate,True,400000,11.65,20.06,25.99
+Lebanon,Civil War,1990,1990,Civil,True,6000,-17.97,44.91,33.74
+Syrian Arab Republic,Civil War,1990,1990,Interstate,False,6000,-9.42,3.78,-0.52
+Ethiopia,2nd Ethiopian Civil War,1991,1991,Civil,True,6000,4.97,-18.95,-7.46
+France,Gulf War,1991,1991,Interstate,False,25000,11.13,2.48,5.15
+Iraq,1st Gulf War,1991,1991,Interstate,True,25000,63.16,61.08,122.58
+Iraq,Gulf War,1991,2003,Interstate,True,37000,63.16,61.08,43.68
+Kuwait,Gulf War,1991,1991,Interstate,True,6000,-4.73,50.46,25.99
+Saudi Arabia,1st Gulf War,1991,1991,Interstate,True,25000,11.46,0.34,3.81
+United Kingdom,1st Gulf War,1991,1991,Interstate,False,25000,13.97,-3.4,4.92
+United Kingdom,Gulf War,1991,2003,Interstate,False,12000,13.97,-3.4,7.7
+United States,Gulf War,1991,1991,Interstate,False,6000,7.1,5.53,5.57
+Bosnia and Herzegovina,Bosnian War,1992,1993,Interstate,True,12000,-21.03,-44.37,15.28
+Bosnia and Herzegovina,Yugoslav Civil War,1992,1992,Civil,True,6000,-21.03,-44.37,8.19
+United States,Somalian Civil War,1993,1993,Interstate,False,1500,4.95,5.54,5.73
+Croatia,Croatian Wars,1995,1995,Interstate,True,90000,-1.2,3.08,-0.36
+Russia,First Chechen War,1995,1995,Interstate,True,25000,-8.6,1.2,-5.16
+United Kingdom,Afghan Civil War,1996,1996,Interstate,False,6000,5.24,7.97,3.14
+Eritrea,Ethiopian Eritrean War,1998,1999,Interstate,True,12000,9.23,-2.53,10.55
+Eritrea,Ethiopian-Eritrean War,1999,1999,Interstate,True,6000,9.19,4.52,10.55
+India,Kargil War,1999,1999,Interstate,True,25000,5.41,2.86,9.3
+Russia,Second Chechen War,2000,2000,Interstate,True,25000,-19.14,15.37,24.38
+United Kingdom,Afghanistan War,2001,2001,Interstate,False,7500,2.17,11.62,10.54
+Iraq,2nd Gulf War,2003,2003,Interstate,True,24000,-1.01,51.89,43.68
+Iraq,Gulf War War,2003,2003,Interstate,True,25000,-1.01,51.89,43.68
+United Kingdom,2nd Gulf War,2003,2003,Interstate,False,6000,1.97,11.44,7.7
+United States,2nd Gulf War,2003,2003,Interstate,False,6000,4.31,6.68,5.23

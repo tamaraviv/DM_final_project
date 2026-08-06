@@ -1,0 +1,21 @@
+﻿Country,War_Name,Actual_GDP_Impact,Predicted_GDP_Impact,Error_Margin
+United States,American Invasion of Grenada,9.28,9.5,0.22
+Egypt,Arab-Israeli Six Day War,7.91,9.88,1.97
+United States,Vietnman War,8.79,10.84,2.05
+Eritrea,Ethiopian-Eritrean War,4.52,7.66,3.14
+United States,Gulf War,5.53,8.74,3.21
+India,Bangladesh War of Independence,12.89,9.27,3.62
+Syrian Arab Republic,Lebanon Civil War,10.67,14.98,4.31
+Malaysia,Indonesian-Malaysian Conflict,3.89,-1.92,5.81
+Israel,Arab-Israeli Six Day War,15.0,8.15,6.85
+Chad,Chad-Libyan War,12.07,4.13,7.94
+India,Sino-Indian War,15.75,6.39,9.36
+Israel,Arab-Israeli Yom Kippur War,19.14,9.62,9.52
+Algeria,Western Sahara Wars,7.72,18.08,10.36
+India,2nd Indo-Pakistani War,-6.74,4.01,10.75
+France,Chadian Civil War,17.71,1.89,15.82
+Iraq,1st Gulf War,61.08,41.28,19.8
+Iraq,2nd Gulf War,51.89,31.2,20.69
+Ethiopia,2nd Ethiopian Civil War,-18.95,3.52,22.47
+Bosnia and Herzegovina,Yugoslav Civil War,-44.37,-13.08,31.29
+Syria,Arab-Israeli Yom Kipur War,45.79,2.55,43.24
