@@ -1,0 +1,97 @@
+"""
+ניתוח סגירת משולשים (Triadic Closure) ואיזון מבני (Structural Balance)
+ברשת המלחמות הבינלאומיות.
+
+השאלה: אם מדינה A לוחמת במדינה B, ומדינה B לוחמת במדינה C -
+האם A ו-C נוטות ללחום זו בזו (משולש סגור), או שהן נשארות ללא קשר
+ישיר (משולש פתוח)?
+
+מבוסס על: final_edge_list.csv (מתוך תיקיית "social graph network")
+- זהו בדיוק קובץ הקשתות ששימש להרצת אלגוריתם Louvain ולבניית
+  הגרף האינטראקטיבי המוצג באתר.
+"""
+
+import pandas as pd
+import networkx as nx
+from itertools import combinations
+from collections import Counter
+
+df = pd.read_csv("final_edge_list.csv")
+
+# הסרת לולאות עצמיות (Source == Target), אלו שגיאות ניקוי נתונים ולא קונפליקטים אמיתיים
+df = df[df["Source"] != df["Target"]].copy()
+
+# בניית גרף לא מכוון (מלחמה בין A ל-B היא יחס סימטרי)
+G = nx.Graph()
+for _, row in df.iterrows():
+    G.add_edge(row["Source"], row["Target"])
+
+print(f"מספר צמתים (מדינות/ישויות) ברשת: {G.number_of_nodes()}")
+print(f"מספר קשתות (זוגות שנלחמו) ברשת: {G.number_of_edges()}")
+print()
+
+# --- ניתוח משולשים: לכל מדינת B, נבדוק את כל הזוגות (A, C) משכניה ---
+open_triads = 0
+closed_triads = 0
+closed_examples = []
+open_examples = []
+
+for B in G.nodes():
+    neighbors = list(G.neighbors(B))
+    for A, C in combinations(neighbors, 2):
+        if G.has_edge(A, C):
+            closed_triads += 1
+            if len(closed_examples) < 15:
+                closed_examples.append((A, B, C))
+        else:
+            open_triads += 1
+            if len(open_examples) < 15:
+                open_examples.append((A, B, C))
+
+total_triads = open_triads + closed_triads
+closure_rate = closed_triads / total_triads if total_triads else 0
+
+print("=== תוצאות ניתוח המשולשים ===")
+print(f"סה\"כ משולשים פוטנציאליים (A-B-C, כאשר A וגם C נלחמו ב-B): {total_triads}")
+print(f"משולשים סגורים (גם A נגד C):   {closed_triads}  ({closed_triads/total_triads:.1%})")
+print(f"משולשים פתוחים (A ו-C ללא קשר): {open_triads}  ({open_triads/total_triads:.1%})")
+print()
+
+# מקדם אשכולות גלובלי (Global Clustering Coefficient) - מדד סטנדרטי לאותה תופעה בדיוק
+gcc = nx.transitivity(G)
+print(f"מקדם אשכולות גלובלי (Transitivity) של הרשת: {gcc:.3f}")
+print("(ההסתברות שלשני שכנים של אותה מדינה יש קשר ישיר ביניהם)")
+print()
+
+print("--- דוגמאות למשולשים סגורים (A נגד B, B נגד C, וגם A נגד C) ---")
+for A, B, C in closed_examples[:8]:
+    print(f"  {A}  <->  {B}  <->  {C}   |  וגם: {A} <-> {C}")
+
+print()
+print("--- דוגמאות למשולשים פתוחים (A נגד B, B נגד C, אין A-C) ---")
+for A, B, C in open_examples[:8]:
+    print(f"  {A}  <->  {B}  <->  {C}   |  אין קשר בין {A} ל-{C}")
+
+# --- ניתוח לפי מדינות-הגשר הידועות (bridge nodes) מהדוח ---
+print()
+print("=== התמקדות במדינות-הגשר (USA, France, UK, Italy, Spain, Russia, Germany) ===")
+bridge_countries = ["USA", "United States", "France", "UK", "United Kingdom",
+                     "Italy", "Spain", "Russia", "Germany"]
+
+for bridge in bridge_countries:
+    if bridge not in G.nodes():
+        continue
+    neighbors = list(G.neighbors(bridge))
+    closed_b = 0
+    open_b = 0
+    for A, C in combinations(neighbors, 2):
+        if G.has_edge(A, C):
+            closed_b += 1
+        else:
+            open_b += 1
+    total_b = closed_b + open_b
+    if total_b == 0:
+        continue
+    print(f"{bridge}: {len(neighbors)} יריבים | "
+          f"{closed_b}/{total_b} משולשים סגורים ({closed_b/total_b:.1%}) | "
+          f"{open_b}/{total_b} משולשים פתוחים ({open_b/total_b:.1%})")
