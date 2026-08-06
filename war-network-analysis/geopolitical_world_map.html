@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geopolitical Conflict World Map Dashboard</title>
+    
+    <!-- Leaflet.js CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" 
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+          
+    <style>
+        /* Modern Premium Dark Theme */
+        :root {
+            --bg-primary: #0d1117;
+            --bg-secondary: #161b22;
+            --bg-tertiary: #21262d;
+            --border-color: #30363d;
+            --text-primary: #c9d1d9;
+            --text-secondary: #8b949e;
+            --text-highlight: #58a6ff;
+            --accent-gold: #f59e0b;
+            --accent-red: #ff7b72;
+            --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-family);
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            height: 100vh;
+            display: flex;
+            overflow: hidden;
+        }
+
+        /* Sidebar Styling */
+        #sidebar {
+            width: 420px;
+            background-color: var(--bg-secondary);
+            border-right: 1px solid var(--border-color);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            z-index: 1000;
+            box-shadow: 4px 0 15px rgba(0, 0, 0, 0.5);
+            flex-shrink: 0;
+        }
+
+        .sidebar-header {
+            padding: 20px;
+            border-bottom: 1px solid var(--border-color);
+            background-color: rgba(22, 27, 34, 0.85);
+        }
+
+        .sidebar-header h1 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #f0f6fc;
+            margin-bottom: 6px;
+            letter-spacing: -0.02em;
+        }
+
+        .sidebar-header p {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            line-height: 1.4;
+        }
+
+        .scroll-container {
+            flex-grow: 1;
+            overflow-y: auto;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        /* Utility classes & Controls */
+        .control-group {
+            background-color: var(--bg-tertiary);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .control-title {
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #f0f6fc;
+            margin-bottom: 4px;
+        }
+
+        /* Toggle Buttons */
+        .btn-group {
+            display: flex;
+            border-radius: 6px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+        }
+
+        .btn-group button {
+            flex: 1;
+            background-color: var(--bg-secondary);
+            border: none;
+            color: var(--text-primary);
+            padding: 10px 12px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn-group button:not(:last-child) {
+            border-right: 1px solid var(--border-color);
+        }
+
+        .btn-group button:hover {
+            background-color: var(--border-color);
+        }
+
+        .btn-group button.active {
+            background-color: var(--text-highlight);
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        /* Slider and Inputs */
+        .slider-container {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .slider-label {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+
+        .slider-label span.val {
+            color: var(--text-highlight);
+            font-weight: 600;
+        }
+
+        input[type="range"] {
+            -webkit-appearance: none;
+            width: 100%;
+            height: 6px;
+            border-radius: 3px;
+            background: var(--bg-secondary);
+            outline: none;
+            border: 1px solid var(--border-color);
+        }
+
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: var(--text-highlight);
+            cursor: pointer;
+            box-shadow: 0 0 5px rgba(0,0,0,0.5);
+            transition: background 0.15s ease;
+        }
+
+        input[type="range"]::-webkit-slider-thumb:hover {
+            background: #79c0ff;
+        }
+
+        /* Search input */
+        .search-container {
+            position: relative;
+        }
+
+        .search-input {
+            width: 100%;
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            padding: 10px 14px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        .search-input:focus {
+            border-color: var(--text-highlight);
+        }
+
+        .autocomplete-list {
+            position: absolute;
+            top: calc(100% + 4px);
+            left: 0;
+            right: 0;
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            max-height: 200px;
+            overflow-y: auto;
+            z-index: 1100;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+            display: none;
+        }
+
+        .autocomplete-item {
+            padding: 10px 14px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            transition: background 0.15s;
+        }
+
+        .autocomplete-item:hover {
+            background-color: var(--bg-tertiary);
+            color: #ffffff;
+        }
+
+        /* Checkbox */
+        .checkbox-container {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.85rem;
+            color: var(--text-primary);
+            cursor: pointer;
+        }
+
+        .checkbox-container input {
+            cursor: pointer;
+        }
+
+        /* Community items */
+        .community-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            max-height: 300px;
+            overflow-y: auto;
+            padding-right: 4px;
+        }
+
+        .community-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 12px;
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .community-item:hover, .community-item.active {
+            border-color: var(--text-highlight);
+            background-color: var(--bg-tertiary);
+        }
+
+        .community-left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .color-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            border: 1px solid rgba(255,255,255,0.2);
+            flex-shrink: 0;
+        }
+
+        .community-name {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #f0f6fc;
+        }
+
+        .community-size {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            background-color: var(--bg-primary);
+            padding: 2px 8px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+        }
+
+        /* Country Info Panel */
+        #info-panel {
+            display: none;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(5px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .info-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 12px;
+        }
+
+        .info-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .info-badge {
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 3px 8px;
+            border-radius: 4px;
+            text-transform: uppercase;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .info-tile {
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 10px;
+        }
+
+        .tile-label {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            color: var(--text-secondary);
+            margin-bottom: 4px;
+            letter-spacing: 0.05em;
+        }
+
+        .tile-val {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: #f0f6fc;
+        }
+
+        .adversary-list {
+            margin-top: 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            max-height: 150px;
+            overflow-y: auto;
+        }
+
+        .adversary-item {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.8rem;
+            padding: 6px 10px;
+            background-color: var(--bg-secondary);
+            border-radius: 4px;
+            border-left: 3px solid var(--accent-red);
+        }
+
+        /* Map Container */
+        #map {
+            flex-grow: 1;
+            height: 100%;
+            background-color: #0b0e14 !important;
+        }
+
+        /* Leaflet Popups & Tooltips styling */
+        .leaflet-popup-content-wrapper, .leaflet-popup-tip {
+            background-color: var(--bg-secondary) !important;
+            color: var(--text-primary) !important;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.6) !important;
+            border-radius: 6px;
+        }
+
+        .leaflet-popup-content {
+            font-family: var(--font-family) !important;
+            font-size: 0.85rem;
+            line-height: 1.4;
+        }
+
+        .leaflet-tooltip {
+            background-color: var(--bg-secondary) !important;
+            color: var(--text-primary) !important;
+            border: 1px solid var(--border-color) !important;
+            border-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.5) !important;
+            font-family: var(--font-family) !important;
+            font-size: 0.8rem !important;
+            padding: 8px 12px !important;
+        }
+
+        /* Reset button overlay */
+        #reset-view-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            padding: 10px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            font-weight: 600;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s;
+        }
+
+        #reset-view-btn:hover {
+            border-color: var(--text-highlight);
+            background-color: var(--bg-tertiary);
+            color: #ffffff;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--border-color);
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--text-secondary);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- SIDEBAR -->
+    <div id="sidebar">
+        <div class="sidebar-header">
+            <h1>Geopolitical Conflict Network</h1>
+            <p>Interactive mapping of direct military conflicts and communities over the past 300 years (sovereign states only).</p>
+        </div>
+        
+        <div class="scroll-container">
+            <!-- ALGORITHM SELECTOR -->
+            <div class="control-group">
+                <div class="control-title">Community Detection Method</div>
+                <div class="btn-group" id="algo-toggle">
+                    <button class="active" onclick="switchAlgorithm('louvain')">Louvain Modularity</button>
+                    <button onclick="switchAlgorithm('gn')">Girvan-Newman</button>
+                </div>
+            </div>
+
+            <!-- SEARCH COUNTRY -->
+            <div class="control-group">
+                <div class="control-title">Locate Sovereign Country</div>
+                <div class="search-container">
+                    <input type="text" id="search-box" class="search-input" placeholder="Search country..." oninput="onSearchInput()">
+                    <div id="autocomplete-results" class="autocomplete-list"></div>
+                </div>
+            </div>
+
+            <!-- VISUAL FILTERS -->
+            <div class="control-group">
+                <div class="control-title">Network Filters</div>
+                
+                <!-- Weight Slider -->
+                <div class="slider-container">
+                    <div class="slider-label">
+                        <span>Min Conflict Weight (Battles)</span>
+                        <span class="val" id="weight-val">1</span>
+                    </div>
+                    <input type="range" id="weight-slider" min="1" max="100" value="1" oninput="onWeightChange(this.value)">
+                </div>
+
+                <!-- Node scale metric -->
+                <div style="display: flex; flex-direction: column; gap: 6px; margin-top: 4px;">
+                    <div class="slider-label">Node Size Scaled By</div>
+                    <div class="btn-group" id="node-size-toggle" style="height: 32px;">
+                        <button class="active" onclick="switchNodeScale('degree')" style="padding: 4px 8px; font-size: 0.75rem;">Degree</button>
+                        <button onclick="switchNodeScale('betweenness')" style="padding: 4px 8px; font-size: 0.75rem;">Betweenness</button>
+                    </div>
+                </div>
+
+                <!-- Highlight Bridges -->
+                <div style="margin-top: 6px;">
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="highlight-bridges-check" onchange="toggleBridgesHighlight(this.checked)">
+                        Highlight Geopolitical Bridges (Gold Outline)
+                    </label>
+                </div>
+            </div>
+
+            <!-- COMMUNITIES LIST -->
+            <div class="control-group">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
+                    <div class="control-title" style="margin-bottom: 0;">Geopolitical Blocs</div>
+                    <span id="reset-comm-filter" style="font-size: 0.75rem; color: var(--text-highlight); cursor: pointer; display: none;" onclick="clearCommunitySelection()">Show All</span>
+                </div>
+                <p style="font-size: 0.75rem; color: var(--text-secondary); margin-bottom: 8px;">Click a community to isolate it on the map and see its geographical scope.</p>
+                <div class="community-list" id="communities-box">
+                    <!-- Dynamic communities go here -->
+                </div>
+            </div>
+
+            <!-- SELECTION DETAILS PANEL -->
+            <div class="control-group" id="info-panel">
+                <!-- Dynamic country details -->
+            </div>
+        </div>
+    </div>
+
+    <!-- MAP CONTAINER -->
+    <div style="position: relative; flex-grow: 1; height: 100%;">
+        <div id="map"></div>
+        <button id="reset-view-btn" onclick="resetMapPerspective()">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor">
+                <path d="M8 0a8 8 0 1 0 8 8A8 8 0 0 0 8 0zm0 14.5a6.5 6.5 0 1 1 6.5-6.5 6.5 6.5 0 0 1-6.5 6.5zM8 4a4 4 0 1 0 4 4 4 4 0 0 0-4-4z"/>
+            </svg>
+            Reset World View
+        </button>
+    </div>
+
+    <!-- Leaflet.js JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" 
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+            
+    <!-- Geopolitical Map Data generated by python script -->
+    <script src="world_map_data.js"></script>
+
+    <script>
+        // High-contrast community color palette
+        const COLOR_PALETTE = [
+            "#58a6ff",  // 1: Soft Blue
+            "#ff7b72",  // 2: Soft Red
+            "#7ee787",  // 3: Soft Green
+            "#d2a8ff",  // 4: Soft Purple
+            "#ffa657",  // 5: Soft Orange
+            "#ff66cc",  // 6: Soft Pink
+            "#f0e68c",  // 7: Khaki Yellow
+            "#00ffff",  // 8: Cyan
+            "#e2e2e2",  // 9: Light Grey
+            "#bc8f8f",  // 10: Rosy Brown
+            "#20b2aa",  // 11: Light Sea Green
+            "#9370db",  // 12: Medium Purple
+            "#ff4500",  // 13: Orange Red
+            "#32cd32",  // 14: Lime Green
+            "#ba55d3",  // 15: Medium Orchid
+            "#ffd700",  // 16: Gold
+            "#40e0d0",  // 17: Turquoise
+            "#ff1493"   // 18: Deep Pink
+        ];
+
+        function getCommunityColor(commId) {
+            const idx = (commId - 1) % COLOR_PALETTE.length;
+            return COLOR_PALETTE[idx];
+        }
+
+        // Global State variables
+        let map;
+        let geojsonLayer;
+        let nodeMarkers = {};
+        let edgeLines = [];
+        let worldGeoJSONData = null;
+        
+        let currentAlgorithm = 'louvain'; // 'louvain' or 'gn'
+        let currentMinWeight = 1;
+        let currentSelectedCountry = null;
+        let currentSelectedCommunity = null;
+        let currentNodeScale = 'degree'; // 'degree' or 'betweenness'
+        let currentHighlightBridges = false;
+
+        // Initialize Map
+        function initMap() {
+            // Setup Leaflet Map centered on coordinates [20, 0]
+            map = L.map('map', {
+                center: [22, 12],
+                zoom: 2.5,
+                minZoom: 2,
+                zoomControl: false
+            });
+
+            // Zoom control position
+            L.control.zoom({ position: 'bottomright' }).addTo(map);
+
+            // High contrast dark base layer (CartoDB DarkMatter)
+            L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+                attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
+                subdomains: 'abcd',
+                maxZoom: 20
+            }).addTo(map);
+
+            // Load world boundaries GeoJSON
+            fetch('https://raw.githubusercontent.com/johan/world.geo.json/master/countries.geo.json')
+                .then(res => res.json())
+                .then(data => {
+                    worldGeoJSONData = data;
+                    renderMapLayers();
+                })
+                .catch(err => {
+                    console.error("Failed to load world GeoJSON boundary map, falling back to node-only visualization:", err);
+                    renderMapLayers();
+                });
+        }
+
+        // Main rendering orchestrator
+        function renderMapLayers() {
+            // 1. Clear previous layers
+            if (geojsonLayer) map.removeLayer(geojsonLayer);
+            edgeLines.forEach(l => map.removeLayer(l));
+            edgeLines = [];
+            Object.values(nodeMarkers).forEach(m => map.removeLayer(m));
+            nodeMarkers = {};
+
+            // Determine active community field key
+            const commKey = currentAlgorithm === 'louvain' ? 'louvain_comm' : 'gn_comm';
+
+            // 2. Render GeoJSON World Boundaries colored by community
+            if (worldGeoJSONData) {
+                geojsonLayer = L.geoJSON(worldGeoJSONData, {
+                    style: styleGeoJSONFeature,
+                    onEachFeature: onEachGeoJSONFeature
+                }).addTo(map);
+            }
+
+            // 3. Render Weighted Conflict Edges
+            renderEdges();
+
+            // 4. Render Country Nodes (Circle markers)
+            renderNodes();
+
+            // 5. Build dynamic sidebar panels
+            renderCommunitiesSidebar();
+        }
+
+        // Styling functions for GeoJSON
+        function styleGeoJSONFeature(feature) {
+            const countryName = feature.properties.name;
+            const mappedNode = findNodeByName(countryName);
+            const commKey = currentAlgorithm === 'louvain' ? 'louvain_comm' : 'gn_comm';
+
+            let fillColor = '#161b22';
+            let fillOpacity = 0.15;
+            let weight = 0.6;
+            let color = '#30363d';
+
+            if (mappedNode) {
+                const commId = mappedNode[commKey];
+                
+                // Check if community isolation filter is active
+                if (currentSelectedCommunity === null || commId === currentSelectedCommunity) {
+                    fillColor = getCommunityColor(commId);
+                    fillOpacity = 0.35;
+                    color = '#4f5b66';
+                    weight = 1.0;
+                } else {
+                    // Faded background for inactive communities
+                    fillOpacity = 0.05;
+                    fillColor = '#21262d';
+                }
+            }
+
+            return {
+                fillColor: fillColor,
+                fillOpacity: fillOpacity,
+                weight: weight,
+                color: color
+            };
+        }
+
+        function onEachGeoJSONFeature(feature, layer) {
+            const countryName = feature.properties.name;
+            const mappedNode = findNodeByName(countryName);
+            const commKey = currentAlgorithm === 'louvain' ? 'louvain_comm' : 'gn_comm';
+
+            if (mappedNode) {
+                const commId = mappedNode[commKey];
+                layer.bindTooltip(`
+                    <strong>${mappedNode.id}</strong><br>
+                    Geopolitical Bloc: Community ${commId}<br>
+                    Degree: ${mappedNode.degree} partners
+                `, { sticky: true });
+
+                layer.on({
+                    mouseover: (e) => {
+                        e.target.setStyle({ fillOpacity: 0.5, weight: 1.5, color: '#f0f6fc' });
+                    },
+                    mouseout: (e) => {
+                        geojsonLayer.resetStyle(e.target);
+                    },
+                    click: (e) => {
+                        selectCountry(mappedNode.id);
+                        map.fitBounds(e.target.getBounds(), { maxZoom: 5 });
+                    }
+                });
+            }
+        }
+
+        // Render straight lines between countries involved in wars
+        function renderEdges() {
+            const commKey = currentAlgorithm === 'louvain' ? 'louvain_comm' : 'gn_comm';
+            const nodeLookup = {};
+            window.worldMapData.nodes.forEach(n => { nodeLookup[n.id] = n; });
+
+            window.worldMapData.edges.forEach(edge => {
+                // Filter by minimum conflict weight slider
+                if (edge.weight < currentMinWeight) return;
+
+                const nSource = nodeLookup[edge.source];
+                const nTarget = nodeLookup[edge.target];
+
+                if (nSource && nTarget && nSource.lat !== 0 && nTarget.lat !== 0) {
+                    const sComm = nSource[commKey];
+                    const tComm = nTarget[commKey];
+
+                    // Check if community filter is active: both nodes must belong to the selected community,
+                    // or if it's a cross-community edge connected to the community
+                    if (currentSelectedCommunity !== null && sComm !== currentSelectedCommunity && tComm !== currentSelectedCommunity) {
+                        return;
+                    }
+
+                    // Determine edge styling
+                    // Inside same community: colored by community. Cross-community: grey.
+                    const isSameComm = sComm === tComm;
+                    const color = isSameComm ? getCommunityColor(sComm) : '#8b949e';
+                    const opacity = isSameComm ? 0.35 : 0.15;
+                    const lineWeight = 1.0 + Math.log1p(edge.weight) * 2.0;
+
+                    // Draw line
+                    const line = L.polyline([[nSource.lat, nSource.lon], [nTarget.lat, nTarget.lon]], {
+                        color: color,
+                        weight: lineWeight,
+                        opacity: opacity,
+                        dashArray: isSameComm ? null : '4, 4'
+                    });
+
+                    line.bindTooltip(`
+                        <strong>Conflict edge</strong><br>
+                        ${edge.source} vs ${edge.target}<br>
+                        Total battles: ${edge.weight}
+                    `);
+
+                    line.on({
+                        mouseover: (e) => { e.target.setStyle({ opacity: 0.8, color: '#ff7b72' }); },
+                        mouseout: (e) => { e.target.setStyle({ opacity: opacity, color: color }); }
+                    });
+
+                    line.addTo(map);
+                    edgeLines.push(line);
+                }
+            });
+        }
+
+        // Render Node Circles
+        function renderNodes() {
+            const commKey = currentAlgorithm === 'louvain' ? 'louvain_comm' : 'gn_comm';
+            
+            // Get maximum degree and betweenness for normalization scaling
+            const maxDeg = Math.max(...window.worldMapData.nodes.map(n => n.degree)) || 1;
+            const maxBet = Math.max(...window.worldMapData.nodes.map(n => n.betweenness_centrality)) || 1;
+
+            window.worldMapData.nodes.forEach(node => {
+                if (node.lat === 0 && node.lon === 0) return; // Skip missing coordinate nodes
+
+                const commId = node[commKey];
+
+                // Check if community filter active
+                if (currentSelectedCommunity !== null && commId !== currentSelectedCommunity) {
+                    return;
+                }
+
+                // Node size scaling
+                let sizeVal = node.degree;
+                let maxVal = maxDeg;
+                if (currentNodeScale === 'betweenness') {
+                    sizeVal = node.betweenness_centrality;
+                    maxVal = maxBet;
+                }
+                const radius = 5 + (sizeVal / maxVal) * 15;
+
+                // Border highlighting
+                let edgeColor = '#ffffff';
+                let borderWeight = 1.2;
+                const isBridgeNode = currentAlgorithm === 'louvain' ? node.is_bridge : node.gn_is_bridge;
+
+                if (currentHighlightBridges && isBridgeNode) {
+                    edgeColor = varColor('--accent-gold');
+                    borderWeight = 2.5;
+                }
+
+                const marker = L.circleMarker([node.lat, node.lon], {
+                    radius: radius,
+                    fillColor: getCommunityColor(commId),
+                    fillOpacity: 0.85,
+                    color: edgeColor,
+                    weight: borderWeight
+                });
+
+                // Detailed popup tooltip on hover
+                marker.bindTooltip(`
+                    <strong>Node: ${node.id}</strong><br>
+                    Community Bloc: Community ${commId}<br>
+                    Degree (Partners): ${node.degree}<br>
+                    Participation Coeff: ${node.participation_coeff.toFixed(3)}<br>
+                    Betweenness: ${node.betweenness_centrality.toFixed(4)}<br>
+                    ${isBridgeNode ? '⚠️ <strong style="color:#f59e0b">Geopolitical Bridge Node</strong>' : ''}
+                `);
+
+                marker.on({
+                    click: () => {
+                        selectCountry(node.id);
+                        map.setView([node.lat, node.lon], 4);
+                    },
+                    mouseover: (e) => {
+                        e.target.setStyle({ fillOpacity: 1.0, weight: borderWeight + 1.0 });
+                    },
+                    mouseout: (e) => {
+                        e.target.setStyle({ fillOpacity: 0.85, color: edgeColor, weight: borderWeight });
+                    }
+                });
+
+                marker.addTo(map);
+                nodeMarkers[node.id] = marker;
+            });
+        }
+
+        // Side Panels Render: Dynamic communities list
+        function renderCommunitiesSidebar() {
+            const summaryKey = currentAlgorithm === 'louvain' ? 'louvain_summary' : 'gn_summary';
+            const summaries = window.worldMapData[summaryKey];
+            const commBox = document.getElementById('communities-box');
+            commBox.innerHTML = '';
+
+            Object.keys(summaries).forEach(cId => {
+                const info = summaries[cId];
+                const item = document.createElement('div');
+                item.className = `community-item ${currentSelectedCommunity == cId ? 'active' : ''}`;
+                
+                const dotColor = getCommunityColor(cId);
+
+                // Show top 3 hubs (most connected countries)
+                const hubsStr = info.hubs.join(', ');
+
+                item.innerHTML = `
+                    <div class="community-left">
+                        <div class="color-dot" style="background-color: ${dotColor}"></div>
+                        <div>
+                            <div class="community-name">Community ${cId}</div>
+                            <div style="font-size: 0.7rem; color: var(--text-secondary); margin-top: 2px;">
+                                Hubs: ${hubsStr || 'None'}
+                            </div>
+                        </div>
+                    </div>
+                    <span class="community-size">${info.size} countries</span>
+                `;
+
+                item.onclick = (e) => {
+                    e.stopPropagation();
+                    selectCommunity(parseInt(cId));
+                };
+
+                commBox.appendChild(item);
+            });
+
+            // Toggle "Show All" community reset button visibility
+            document.getElementById('reset-comm-filter').style.display = currentSelectedCommunity !== null ? 'inline' : 'none';
+        }
+
+        // Show country details panel
+        function selectCountry(countryName) {
+            currentSelectedCountry = countryName;
+            const node = window.worldMapData.nodes.find(n => n.id === countryName);
+            const infoPanel = document.getElementById('info-panel');
+
+            if (!node) {
+                infoPanel.style.display = 'none';
+                return;
+            }
+
+            // Find all adversaries of the selected country from edge list
+            const adversaries = [];
+            window.worldMapData.edges.forEach(edge => {
+                if (edge.source === countryName) {
+                    adversaries.append({ name: edge.target, battles: edge.weight });
+                } else if (edge.target === countryName) {
+                    adversaries.append({ name: edge.source, battles: edge.weight });
+                }
+            });
+            // Sort adversaries by battle frequency descending
+            adversaries.sort((a, b) => b.battles - a.battles);
+
+            const commKey = currentAlgorithm === 'louvain' ? 'louvain_comm' : 'gn_comm';
+            const isBridge = currentAlgorithm === 'louvain' ? node.is_bridge : node.gn_is_bridge;
+            const commId = node[commKey];
+
+            // Render details card
+            infoPanel.innerHTML = `
+                <div class="info-header">
+                    <div>
+                        <div class="info-title">${node.id}</div>
+                        <div style="font-size: 0.8rem; color: var(--text-secondary); margin-top: 2px;">
+                            Geopolitical Community Bloc: ${commId}
+                        </div>
+                    </div>
+                    <span class="info-badge" style="background-color: ${isBridge ? 'var(--accent-gold)' : 'var(--border-color)'}; color: ${isBridge ? '#000000' : 'var(--text-primary)'}">
+                        ${isBridge ? 'Bridge' : 'Standard'}
+                    </span>
+                </div>
+
+                <div class="info-grid">
+                    <div class="info-tile">
+                        <div class="tile-label">Degree Centrality</div>
+                        <div class="tile-val">${node.degree}</div>
+                    </div>
+                    <div class="info-tile">
+                        <div class="tile-label">Betweenness</div>
+                        <div class="tile-val">${node.betweenness_centrality.toFixed(4)}</div>
+                    </div>
+                    <div class="info-tile">
+                        <div class="tile-label">Participation Coeff</div>
+                        <div class="tile-val">${node.participation_coeff.toFixed(3)}</div>
+                    </div>
+                    <div class="info-tile">
+                        <div class="tile-label">Weighted Path Intensity</div>
+                        <div class="tile-val">${node.weighted_betweenness.toFixed(4)}</div>
+                    </div>
+                </div>
+
+                <div class="control-title" style="font-size: 0.75rem; margin-bottom: 6px;">Top Military Adversaries</div>
+                <div class="adversary-list">
+                    ${adversaries.map(adv => `
+                        <div class="adversary-item">
+                            <span>${adv.name}</span>
+                            <strong style="color: #ff7b72;">${adv.battles} battles</strong>
+                        </div>
+                    `).join('')}
+                    ${adversaries.length === 0 ? '<div style="font-size: 0.8rem; color: var(--text-secondary); font-style: italic;">No conflicts recorded above the weight filter.</div>' : ''}
+                </div>
+            `;
+            infoPanel.style.display = 'block';
+
+            // Highlight the node circle border
+            Object.values(nodeMarkers).forEach(marker => {
+                marker.setStyle({ color: '#ffffff', weight: 1.2 });
+            });
+            if (nodeMarkers[countryName]) {
+                nodeMarkers[countryName].setStyle({ color: '#ff7b72', weight: 3 });
+                nodeMarkers[countryName].bringToFront();
+            }
+        }
+
+        // Handle community filter
+        function selectCommunity(cId) {
+            if (currentSelectedCommunity === cId) {
+                // Toggle off if clicking the already active one
+                currentSelectedCommunity = null;
+            } else {
+                currentSelectedCommunity = cId;
+            }
+            renderMapLayers();
+        }
+
+        function clearCommunitySelection() {
+            currentSelectedCommunity = null;
+            renderMapLayers();
+        }
+
+        // Algorithm Switch
+        function switchAlgorithm(algo) {
+            currentAlgorithm = algo;
+            // Update active state in UI
+            const buttons = document.querySelectorAll('#algo-toggle button');
+            buttons[0].classList.toggle('active', algo === 'louvain');
+            buttons[1].classList.toggle('active', algo === 'gn');
+            
+            // Re-render
+            renderMapLayers();
+            if (currentSelectedCountry) {
+                selectCountry(currentSelectedCountry);
+            }
+        }
+
+        // Node scale switcher
+        function switchNodeScale(scale) {
+            currentNodeScale = scale;
+            const buttons = document.querySelectorAll('#node-size-toggle button');
+            buttons[0].classList.toggle('active', scale === 'degree');
+            buttons[1].classList.toggle('active', scale === 'betweenness');
+            renderNodes();
+        }
+
+        // Weight slider filter
+        function onWeightChange(val) {
+            document.getElementById('weight-val').innerText = val;
+            currentMinWeight = parseInt(val);
+            renderMapLayers();
+            if (currentSelectedCountry) {
+                selectCountry(currentSelectedCountry);
+            }
+        }
+
+        // Highlight bridge toggle
+        function toggleBridgesHighlight(checked) {
+            currentHighlightBridges = checked;
+            renderNodes();
+        }
+
+        // Reset Map View perspective
+        function resetMapPerspective() {
+            map.setView([22, 12], 2.5);
+            clearCommunitySelection();
+            currentSelectedCountry = null;
+            document.getElementById('info-panel').style.display = 'none';
+            renderMapLayers();
+        }
+
+        // Autocomplete Search logic
+        function onSearchInput() {
+            const input = document.getElementById('search-box').value.toLowerCase();
+            const container = document.getElementById('autocomplete-results');
+            container.innerHTML = '';
+
+            if (!input) {
+                container.style.display = 'none';
+                return;
+            }
+
+            const matches = window.worldMapData.nodes.filter(n => n.id.toLowerCase().includes(input));
+
+            if (matches.length > 0) {
+                matches.slice(0, 5).forEach(m => {
+                    const div = document.createElement('div');
+                    div.className = 'autocomplete-item';
+                    div.innerText = m.id;
+                    div.onclick = () => {
+                        document.getElementById('search-box').value = m.id;
+                        container.style.display = 'none';
+                        selectCountry(m.id);
+                        if (nodeMarkers[m.id]) {
+                            map.setView([m.lat, m.lon], 4);
+                        }
+                    };
+                    container.appendChild(div);
+                });
+                container.style.display = 'block';
+            } else {
+                container.style.display = 'none';
+            }
+        }
+
+        // Close search list on clicking outside
+        document.addEventListener('click', (e) => {
+            if (e.target.id !== 'search-box') {
+                document.getElementById('autocomplete-results').style.display = 'none';
+            }
+        });
+
+        // Utility helper to get computed CSS variables
+        function varColor(varName) {
+            return getComputedStyle(document.documentElement).getPropertyValue(varName).trim();
+        }
+
+        function findNodeByName(name) {
+            // Loose matching for slight variations (e.g. USA vs United States)
+            const lowerName = name.toLowerCase();
+            return window.worldMapData.nodes.find(n => {
+                const nLower = n.id.toLowerCase();
+                return nLower === lowerName || 
+                       (nLower === "united states" && lowerName === "united states of america") ||
+                       (nLower === "russia" && lowerName === "russian federation");
+            });
+        }
+
+        // Page Start
+        window.onload = () => {
+            initMap();
+        };
+    </script>
+</body>
+</html>
