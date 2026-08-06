@@ -4,3 +4,6 @@ GDP Timeline Graph/datasets/WB_WDI.csv
 # Ignore python caches
 **/__pycache__/
 *.pyc
+
+# Local Netlify folder
+.netlify
